@@ -1,0 +1,3766 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_862e3a02e093cdc3aa5b30440766bce9 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.1.0/leaflet.markercluster.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.1.0/MarkerCluster.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.1.0/MarkerCluster.Default.css"/>
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_862e3a02e093cdc3aa5b30440766bce9" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_862e3a02e093cdc3aa5b30440766bce9 = L.map(
+                "map_862e3a02e093cdc3aa5b30440766bce9",
+                {
+                    center: [20.0, 0.0],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 2,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_936ab8c6a7950aa5ec333a97970c550d = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_936ab8c6a7950aa5ec333a97970c550d.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            var marker_cluster_4248954a9a71f3f0720f0d4e58c471e2 = L.markerClusterGroup(
+                {
+}
+            );
+        
+    
+            var circle_marker_1868bb087c29ab16514213f5bf90b820 = L.circleMarker(
+                [39.03, -77.5],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_4248954a9a71f3f0720f0d4e58c471e2);
+        
+    
+        var popup_53bc5cab8657e440353692caa0d8c7c6 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_4edf0d5fa77b8a72dc701cc76c2267a7 = $(`<div id="html_4edf0d5fa77b8a72dc701cc76c2267a7" style="width: 100.0%; height: 100.0%;">IP: 8.8.8.8<br>Type: Malware<br>Severity: High<br>Risk Score: 94<br>Time: 2026-02-13 12:17:48</div>`)[0];
+                popup_53bc5cab8657e440353692caa0d8c7c6.setContent(html_4edf0d5fa77b8a72dc701cc76c2267a7);
+            
+        
+
+        circle_marker_1868bb087c29ab16514213f5bf90b820.bindPopup(popup_53bc5cab8657e440353692caa0d8c7c6)
+        ;
+
+        
+    
+    
+            var circle_marker_87a5cdd2c72fcacd4fefcff397b8eae1 = L.circleMarker(
+                [22.3193, 114.1693],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_4248954a9a71f3f0720f0d4e58c471e2);
+        
+    
+        var popup_1ab08c65aa2e9a4ca2034562c78b7c8b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_5d0be5e7db1cf445ad9e25a1c711874d = $(`<div id="html_5d0be5e7db1cf445ad9e25a1c711874d" style="width: 100.0%; height: 100.0%;">IP: 1.1.1.1<br>Type: Phishing<br>Severity: Medium<br>Risk Score: 44<br>Time: 2026-02-13 12:17:48</div>`)[0];
+                popup_1ab08c65aa2e9a4ca2034562c78b7c8b.setContent(html_5d0be5e7db1cf445ad9e25a1c711874d);
+            
+        
+
+        circle_marker_87a5cdd2c72fcacd4fefcff397b8eae1.bindPopup(popup_1ab08c65aa2e9a4ca2034562c78b7c8b)
+        ;
+
+        
+    
+    
+            var circle_marker_0afaa436db53ee1111a9e301aedca34d = L.circleMarker(
+                [51.5072, -0.127586],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_4248954a9a71f3f0720f0d4e58c471e2);
+        
+    
+        var popup_dfe17cf6fd3578842c8aa05ca36ec21d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_6b6006a046e83214c2b8b23399b8c7d3 = $(`<div id="html_6b6006a046e83214c2b8b23399b8c7d3" style="width: 100.0%; height: 100.0%;">IP: 142.250.200.14<br>Type: Ransomware<br>Severity: High<br>Risk Score: 83<br>Time: 2026-02-13 12:17:48</div>`)[0];
+                popup_dfe17cf6fd3578842c8aa05ca36ec21d.setContent(html_6b6006a046e83214c2b8b23399b8c7d3);
+            
+        
+
+        circle_marker_0afaa436db53ee1111a9e301aedca34d.bindPopup(popup_dfe17cf6fd3578842c8aa05ca36ec21d)
+        ;
+
+        
+    
+    
+            var circle_marker_04553ca81567012cb3448ca1c724e3d8 = L.circleMarker(
+                [35.6164, 139.7425],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_4248954a9a71f3f0720f0d4e58c471e2);
+        
+    
+        var popup_3b4802bfd2313fb8128901174e7451d5 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b8926910f718f5609634bb11374432f6 = $(`<div id="html_b8926910f718f5609634bb11374432f6" style="width: 100.0%; height: 100.0%;">IP: 45.77.23.11<br>Type: BruteForce<br>Severity: Low<br>Risk Score: 25<br>Time: 2026-02-13 12:17:48</div>`)[0];
+                popup_3b4802bfd2313fb8128901174e7451d5.setContent(html_b8926910f718f5609634bb11374432f6);
+            
+        
+
+        circle_marker_04553ca81567012cb3448ca1c724e3d8.bindPopup(popup_3b4802bfd2313fb8128901174e7451d5)
+        ;
+
+        
+    
+    
+            var circle_marker_2647c30f8f619a9bc5245437457f8d29 = L.circleMarker(
+                [40.7127, -74.0059],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_4248954a9a71f3f0720f0d4e58c471e2);
+        
+    
+        var popup_cbf557b3108487f89ccedbbafca85b99 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_18a942581b89d9d4737f057f333eff29 = $(`<div id="html_18a942581b89d9d4737f057f333eff29" style="width: 100.0%; height: 100.0%;">IP: 203.0.113.45<br>Type: Spyware<br>Severity: Medium<br>Risk Score: 59<br>Time: 2026-02-13 12:17:48</div>`)[0];
+                popup_cbf557b3108487f89ccedbbafca85b99.setContent(html_18a942581b89d9d4737f057f333eff29);
+            
+        
+
+        circle_marker_2647c30f8f619a9bc5245437457f8d29.bindPopup(popup_cbf557b3108487f89ccedbbafca85b99)
+        ;
+
+        
+    
+    
+            marker_cluster_4248954a9a71f3f0720f0d4e58c471e2.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            tile_layer_936ab8c6a7950aa5ec333a97970c550d.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            marker_cluster_4248954a9a71f3f0720f0d4e58c471e2.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            var circle_marker_334e8281f0a25fe699e339c0c7def857 = L.circleMarker(
+                [1.35328, 103.942],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_4248954a9a71f3f0720f0d4e58c471e2);
+        
+    
+        var popup_25b328b177d5e257ea8fcb97989694b6 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_4fbcf7fc374247d2bceb67b876f71f89 = $(`<div id="html_4fbcf7fc374247d2bceb67b876f71f89" style="width: 100.0%; height: 100.0%;">IP: 203.208.170.244<br>Type: Ransomware<br>Severity: High<br>Risk Score: 96<br>Time: 2026-02-13 12:17:54</div>`)[0];
+                popup_25b328b177d5e257ea8fcb97989694b6.setContent(html_4fbcf7fc374247d2bceb67b876f71f89);
+            
+        
+
+        circle_marker_334e8281f0a25fe699e339c0c7def857.bindPopup(popup_25b328b177d5e257ea8fcb97989694b6)
+        ;
+
+        
+    
+    
+            tile_layer_936ab8c6a7950aa5ec333a97970c550d.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            marker_cluster_4248954a9a71f3f0720f0d4e58c471e2.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            var circle_marker_cd80e6a6aa68256d3214411aa2ae215d = L.circleMarker(
+                [30.2427, -97.7217],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_4248954a9a71f3f0720f0d4e58c471e2);
+        
+    
+        var popup_e18fd2d614bf59ec1f2e86f046324e8c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_8cb5e44dcf22c4f3a673c674598fce1f = $(`<div id="html_8cb5e44dcf22c4f3a673c674598fce1f" style="width: 100.0%; height: 100.0%;">IP: 40.217.16.248<br>Type: Phishing<br>Severity: High<br>Risk Score: 88<br>Time: 2026-02-13 12:17:59</div>`)[0];
+                popup_e18fd2d614bf59ec1f2e86f046324e8c.setContent(html_8cb5e44dcf22c4f3a673c674598fce1f);
+            
+        
+
+        circle_marker_cd80e6a6aa68256d3214411aa2ae215d.bindPopup(popup_e18fd2d614bf59ec1f2e86f046324e8c)
+        ;
+
+        
+    
+    
+            tile_layer_936ab8c6a7950aa5ec333a97970c550d.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            marker_cluster_4248954a9a71f3f0720f0d4e58c471e2.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            var circle_marker_abb3271f2da91ce7d0344a2119386958 = L.circleMarker(
+                [-33.23852745345721, -158.3349950811109],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_4248954a9a71f3f0720f0d4e58c471e2);
+        
+    
+        var popup_b945a81663957707b54c425afeba7736 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_5c93cc0d5f16664007aa0bfc79ce72dd = $(`<div id="html_5c93cc0d5f16664007aa0bfc79ce72dd" style="width: 100.0%; height: 100.0%;">IP: 245.76.54.76<br>Type: Malware<br>Severity: Low<br>Risk Score: 22<br>Time: 2026-02-13 12:18:05</div>`)[0];
+                popup_b945a81663957707b54c425afeba7736.setContent(html_5c93cc0d5f16664007aa0bfc79ce72dd);
+            
+        
+
+        circle_marker_abb3271f2da91ce7d0344a2119386958.bindPopup(popup_b945a81663957707b54c425afeba7736)
+        ;
+
+        
+    
+    
+            tile_layer_936ab8c6a7950aa5ec333a97970c550d.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            marker_cluster_4248954a9a71f3f0720f0d4e58c471e2.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            var circle_marker_0142d5d7673b49b49d4062ba496ed3ce = L.circleMarker(
+                [48.7863, 9.23807],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_4248954a9a71f3f0720f0d4e58c471e2);
+        
+    
+        var popup_fb1df9cfd8aeefd04449ff265e4965d4 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e4a8fc41dec379da28c235df2a87e9b4 = $(`<div id="html_e4a8fc41dec379da28c235df2a87e9b4" style="width: 100.0%; height: 100.0%;">IP: 53.127.6.200<br>Type: Ransomware<br>Severity: High<br>Risk Score: 85<br>Time: 2026-02-13 12:18:11</div>`)[0];
+                popup_fb1df9cfd8aeefd04449ff265e4965d4.setContent(html_e4a8fc41dec379da28c235df2a87e9b4);
+            
+        
+
+        circle_marker_0142d5d7673b49b49d4062ba496ed3ce.bindPopup(popup_fb1df9cfd8aeefd04449ff265e4965d4)
+        ;
+
+        
+    
+    
+            tile_layer_936ab8c6a7950aa5ec333a97970c550d.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            marker_cluster_4248954a9a71f3f0720f0d4e58c471e2.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            var circle_marker_b7319bff8340ca00e1086d278eff7cf0 = L.circleMarker(
+                [30.2943, 120.1663],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_4248954a9a71f3f0720f0d4e58c471e2);
+        
+    
+        var popup_d87cbe9e6c3502e9fb721e9581c5f2a8 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d54bc75b7699cafbdc94cf71d6b14569 = $(`<div id="html_d54bc75b7699cafbdc94cf71d6b14569" style="width: 100.0%; height: 100.0%;">IP: 223.7.106.81<br>Type: Phishing<br>Severity: Medium<br>Risk Score: 53<br>Time: 2026-02-13 12:18:16</div>`)[0];
+                popup_d87cbe9e6c3502e9fb721e9581c5f2a8.setContent(html_d54bc75b7699cafbdc94cf71d6b14569);
+            
+        
+
+        circle_marker_b7319bff8340ca00e1086d278eff7cf0.bindPopup(popup_d87cbe9e6c3502e9fb721e9581c5f2a8)
+        ;
+
+        
+    
+    
+            tile_layer_936ab8c6a7950aa5ec333a97970c550d.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            marker_cluster_4248954a9a71f3f0720f0d4e58c471e2.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            var circle_marker_c50279a8d5fad95cf830b064cb43274f = L.circleMarker(
+                [39.911, 116.395],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_4248954a9a71f3f0720f0d4e58c471e2);
+        
+    
+        var popup_d863aa6d6de9b8d1e0d2c234aed29b53 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_860f429f38b8247a4841538e096b5696 = $(`<div id="html_860f429f38b8247a4841538e096b5696" style="width: 100.0%; height: 100.0%;">IP: 8.161.42.201<br>Type: BruteForce<br>Severity: Medium<br>Risk Score: 78<br>Time: 2026-02-13 12:18:22</div>`)[0];
+                popup_d863aa6d6de9b8d1e0d2c234aed29b53.setContent(html_860f429f38b8247a4841538e096b5696);
+            
+        
+
+        circle_marker_c50279a8d5fad95cf830b064cb43274f.bindPopup(popup_d863aa6d6de9b8d1e0d2c234aed29b53)
+        ;
+
+        
+    
+    
+            tile_layer_936ab8c6a7950aa5ec333a97970c550d.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            marker_cluster_4248954a9a71f3f0720f0d4e58c471e2.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            var circle_marker_f61fb9591bc9ecf37f6dcee3e5d7d584 = L.circleMarker(
+                [51.5074, -0.127758],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_4248954a9a71f3f0720f0d4e58c471e2);
+        
+    
+        var popup_e561ba56c130f8ebeda0e1ab659cf0f8 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f133dcdec41c631c1b3fb8261b301858 = $(`<div id="html_f133dcdec41c631c1b3fb8261b301858" style="width: 100.0%; height: 100.0%;">IP: 25.134.73.153<br>Type: Spyware<br>Severity: Low<br>Risk Score: 26<br>Time: 2026-02-13 12:18:28</div>`)[0];
+                popup_e561ba56c130f8ebeda0e1ab659cf0f8.setContent(html_f133dcdec41c631c1b3fb8261b301858);
+            
+        
+
+        circle_marker_f61fb9591bc9ecf37f6dcee3e5d7d584.bindPopup(popup_e561ba56c130f8ebeda0e1ab659cf0f8)
+        ;
+
+        
+    
+    
+            tile_layer_936ab8c6a7950aa5ec333a97970c550d.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            marker_cluster_4248954a9a71f3f0720f0d4e58c471e2.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            var circle_marker_68f81c408071963ece3701e00377f1d9 = L.circleMarker(
+                [12.718251540897867, 166.50016509190868],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_4248954a9a71f3f0720f0d4e58c471e2);
+        
+    
+        var popup_d608673a0ebf2ba117b654b1d300d036 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_8c3b8578f87e96934d5823860482f987 = $(`<div id="html_8c3b8578f87e96934d5823860482f987" style="width: 100.0%; height: 100.0%;">IP: 127.231.252.144<br>Type: Malware<br>Severity: Low<br>Risk Score: 32<br>Time: 2026-02-13 12:18:33</div>`)[0];
+                popup_d608673a0ebf2ba117b654b1d300d036.setContent(html_8c3b8578f87e96934d5823860482f987);
+            
+        
+
+        circle_marker_68f81c408071963ece3701e00377f1d9.bindPopup(popup_d608673a0ebf2ba117b654b1d300d036)
+        ;
+
+        
+    
+    
+            tile_layer_936ab8c6a7950aa5ec333a97970c550d.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            marker_cluster_4248954a9a71f3f0720f0d4e58c471e2.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            var circle_marker_4f82e4ab5a1eb6bf48ce557211d7db06 = L.circleMarker(
+                [37.3861, -121.901],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_4248954a9a71f3f0720f0d4e58c471e2);
+        
+    
+        var popup_8e367f5dc9cbf33f3d4fbf9e7224a68c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_64168b4ba1aff1bd9bfd465fab515cd7 = $(`<div id="html_64168b4ba1aff1bd9bfd465fab515cd7" style="width: 100.0%; height: 100.0%;">IP: 135.142.133.1<br>Type: Malware<br>Severity: High<br>Risk Score: 97<br>Time: 2026-02-13 12:18:39</div>`)[0];
+                popup_8e367f5dc9cbf33f3d4fbf9e7224a68c.setContent(html_64168b4ba1aff1bd9bfd465fab515cd7);
+            
+        
+
+        circle_marker_4f82e4ab5a1eb6bf48ce557211d7db06.bindPopup(popup_8e367f5dc9cbf33f3d4fbf9e7224a68c)
+        ;
+
+        
+    
+    
+            tile_layer_936ab8c6a7950aa5ec333a97970c550d.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            marker_cluster_4248954a9a71f3f0720f0d4e58c471e2.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            var circle_marker_1bb3c6de0435e0bed6e8311ea74410a3 = L.circleMarker(
+                [11.0102, 76.9701],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_4248954a9a71f3f0720f0d4e58c471e2);
+        
+    
+        var popup_2c4c0fc3542c2fad80b7a5d4c5eddf98 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_86359086e17079a089c0cb9d97688efa = $(`<div id="html_86359086e17079a089c0cb9d97688efa" style="width: 100.0%; height: 100.0%;">IP: 103.130.205.180<br>Type: Ransomware<br>Severity: Medium<br>Risk Score: 53<br>Time: 2026-02-13 12:18:45</div>`)[0];
+                popup_2c4c0fc3542c2fad80b7a5d4c5eddf98.setContent(html_86359086e17079a089c0cb9d97688efa);
+            
+        
+
+        circle_marker_1bb3c6de0435e0bed6e8311ea74410a3.bindPopup(popup_2c4c0fc3542c2fad80b7a5d4c5eddf98)
+        ;
+
+        
+    
+    
+            tile_layer_936ab8c6a7950aa5ec333a97970c550d.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            marker_cluster_4248954a9a71f3f0720f0d4e58c471e2.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            var circle_marker_fce84deb2e0c8de7f6272db1aa83d8c9 = L.circleMarker(
+                [51.9142, -0.3716],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_4248954a9a71f3f0720f0d4e58c471e2);
+        
+    
+        var popup_1be377038589a37421b9d8b2b8b91a85 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_546ef8739f71df4e15f239139fd07be3 = $(`<div id="html_546ef8739f71df4e15f239139fd07be3" style="width: 100.0%; height: 100.0%;">IP: 86.141.63.81<br>Type: BruteForce<br>Severity: Low<br>Risk Score: 23<br>Time: 2026-02-13 12:18:50</div>`)[0];
+                popup_1be377038589a37421b9d8b2b8b91a85.setContent(html_546ef8739f71df4e15f239139fd07be3);
+            
+        
+
+        circle_marker_fce84deb2e0c8de7f6272db1aa83d8c9.bindPopup(popup_1be377038589a37421b9d8b2b8b91a85)
+        ;
+
+        
+    
+    
+            tile_layer_936ab8c6a7950aa5ec333a97970c550d.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            marker_cluster_4248954a9a71f3f0720f0d4e58c471e2.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            var circle_marker_d55883e7c41aa96556e1bc554bbd920d = L.circleMarker(
+                [41.2798, 36.3361],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_4248954a9a71f3f0720f0d4e58c471e2);
+        
+    
+        var popup_429dbca41c7ce0a46ff511be34c31764 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_45dd9d53a851aa620921712cb2a037ad = $(`<div id="html_45dd9d53a851aa620921712cb2a037ad" style="width: 100.0%; height: 100.0%;">IP: 88.244.44.79<br>Type: Malware<br>Severity: Medium<br>Risk Score: 52<br>Time: 2026-02-13 12:18:56</div>`)[0];
+                popup_429dbca41c7ce0a46ff511be34c31764.setContent(html_45dd9d53a851aa620921712cb2a037ad);
+            
+        
+
+        circle_marker_d55883e7c41aa96556e1bc554bbd920d.bindPopup(popup_429dbca41c7ce0a46ff511be34c31764)
+        ;
+
+        
+    
+    
+            tile_layer_936ab8c6a7950aa5ec333a97970c550d.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            marker_cluster_4248954a9a71f3f0720f0d4e58c471e2.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            var circle_marker_ceb3a09a01cf0f1df96d384377e9aa76 = L.circleMarker(
+                [37.639, 127.034],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_4248954a9a71f3f0720f0d4e58c471e2);
+        
+    
+        var popup_b27323407d1f540745b952b1c905f797 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_3b1144f4d657241cf729e43ba30571ae = $(`<div id="html_3b1144f4d657241cf729e43ba30571ae" style="width: 100.0%; height: 100.0%;">IP: 27.163.45.35<br>Type: Malware<br>Severity: Low<br>Risk Score: 1<br>Time: 2026-02-13 12:19:01</div>`)[0];
+                popup_b27323407d1f540745b952b1c905f797.setContent(html_3b1144f4d657241cf729e43ba30571ae);
+            
+        
+
+        circle_marker_ceb3a09a01cf0f1df96d384377e9aa76.bindPopup(popup_b27323407d1f540745b952b1c905f797)
+        ;
+
+        
+    
+    
+            tile_layer_936ab8c6a7950aa5ec333a97970c550d.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            marker_cluster_4248954a9a71f3f0720f0d4e58c471e2.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            var circle_marker_fc69b37a6e33ef6db09b40572ea96d76 = L.circleMarker(
+                [34.0532, -118.252],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_4248954a9a71f3f0720f0d4e58c471e2);
+        
+    
+        var popup_a3e8c656c2b786eb81f7d6b1fee17e8d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d6031725cded2b7879b3f6445219cbac = $(`<div id="html_d6031725cded2b7879b3f6445219cbac" style="width: 100.0%; height: 100.0%;">IP: 206.16.56.241<br>Type: Malware<br>Severity: High<br>Risk Score: 86<br>Time: 2026-02-13 12:19:07</div>`)[0];
+                popup_a3e8c656c2b786eb81f7d6b1fee17e8d.setContent(html_d6031725cded2b7879b3f6445219cbac);
+            
+        
+
+        circle_marker_fc69b37a6e33ef6db09b40572ea96d76.bindPopup(popup_a3e8c656c2b786eb81f7d6b1fee17e8d)
+        ;
+
+        
+    
+    
+            tile_layer_936ab8c6a7950aa5ec333a97970c550d.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            marker_cluster_4248954a9a71f3f0720f0d4e58c471e2.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            var circle_marker_2f3f19173868ac69f5b0ef135a7164bd = L.circleMarker(
+                [37.5945, 127.1321],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_4248954a9a71f3f0720f0d4e58c471e2);
+        
+    
+        var popup_013263ca228085a148be311b7b6b6b67 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_4e6bf5e33ced5fa5a17766135428e79a = $(`<div id="html_4e6bf5e33ced5fa5a17766135428e79a" style="width: 100.0%; height: 100.0%;">IP: 61.39.128.156<br>Type: Phishing<br>Severity: High<br>Risk Score: 83<br>Time: 2026-02-13 12:19:13</div>`)[0];
+                popup_013263ca228085a148be311b7b6b6b67.setContent(html_4e6bf5e33ced5fa5a17766135428e79a);
+            
+        
+
+        circle_marker_2f3f19173868ac69f5b0ef135a7164bd.bindPopup(popup_013263ca228085a148be311b7b6b6b67)
+        ;
+
+        
+    
+    
+            tile_layer_936ab8c6a7950aa5ec333a97970c550d.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            marker_cluster_4248954a9a71f3f0720f0d4e58c471e2.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            var circle_marker_465a9409d297cc92ee959dcb85c23a04 = L.circleMarker(
+                [39.9819, -82.9048],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_4248954a9a71f3f0720f0d4e58c471e2);
+        
+    
+        var popup_be9078d887a4d748d9317d53c37e72b2 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d7f68dee456cbbec85f840741cd21a83 = $(`<div id="html_d7f68dee456cbbec85f840741cd21a83" style="width: 100.0%; height: 100.0%;">IP: 55.238.3.201<br>Type: Ransomware<br>Severity: Medium<br>Risk Score: 45<br>Time: 2026-02-13 12:19:18</div>`)[0];
+                popup_be9078d887a4d748d9317d53c37e72b2.setContent(html_d7f68dee456cbbec85f840741cd21a83);
+            
+        
+
+        circle_marker_465a9409d297cc92ee959dcb85c23a04.bindPopup(popup_be9078d887a4d748d9317d53c37e72b2)
+        ;
+
+        
+    
+    
+            tile_layer_936ab8c6a7950aa5ec333a97970c550d.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            marker_cluster_4248954a9a71f3f0720f0d4e58c471e2.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            var circle_marker_b28bbd8094ac8c7556b77c0fbd720be1 = L.circleMarker(
+                [39.9042, 116.407],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_4248954a9a71f3f0720f0d4e58c471e2);
+        
+    
+        var popup_a9a2a2a352536b8eed3648981e8c75bd = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_acbae50c03136c61a22646cc176d7d7f = $(`<div id="html_acbae50c03136c61a22646cc176d7d7f" style="width: 100.0%; height: 100.0%;">IP: 59.211.120.252<br>Type: BruteForce<br>Severity: Low<br>Risk Score: 28<br>Time: 2026-02-13 12:19:24</div>`)[0];
+                popup_a9a2a2a352536b8eed3648981e8c75bd.setContent(html_acbae50c03136c61a22646cc176d7d7f);
+            
+        
+
+        circle_marker_b28bbd8094ac8c7556b77c0fbd720be1.bindPopup(popup_a9a2a2a352536b8eed3648981e8c75bd)
+        ;
+
+        
+    
+    
+            tile_layer_936ab8c6a7950aa5ec333a97970c550d.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            marker_cluster_4248954a9a71f3f0720f0d4e58c471e2.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            var circle_marker_c8d742b9f149037f5a9b521fec0bf9ec = L.circleMarker(
+                [52.5664, -2.0662],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_4248954a9a71f3f0720f0d4e58c471e2);
+        
+    
+        var popup_106af23574eac0b674b0de1d59390f7f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c8a1745d9ec7d440e3e2543840e24e0c = $(`<div id="html_c8a1745d9ec7d440e3e2543840e24e0c" style="width: 100.0%; height: 100.0%;">IP: 134.220.5.148<br>Type: Ransomware<br>Severity: Low<br>Risk Score: 36<br>Time: 2026-02-13 12:19:30</div>`)[0];
+                popup_106af23574eac0b674b0de1d59390f7f.setContent(html_c8a1745d9ec7d440e3e2543840e24e0c);
+            
+        
+
+        circle_marker_c8d742b9f149037f5a9b521fec0bf9ec.bindPopup(popup_106af23574eac0b674b0de1d59390f7f)
+        ;
+
+        
+    
+    
+            tile_layer_936ab8c6a7950aa5ec333a97970c550d.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            marker_cluster_4248954a9a71f3f0720f0d4e58c471e2.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            var circle_marker_057eef10826fe9140210851e26a1624d = L.circleMarker(
+                [35.6629, 139.761],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_4248954a9a71f3f0720f0d4e58c471e2);
+        
+    
+        var popup_8b435cf2215897f34ffe5e13eb000747 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_8e144acee76e5c45f6d36aee6ffdd275 = $(`<div id="html_8e144acee76e5c45f6d36aee6ffdd275" style="width: 100.0%; height: 100.0%;">IP: 114.50.200.47<br>Type: Spyware<br>Severity: Medium<br>Risk Score: 76<br>Time: 2026-02-13 12:19:35</div>`)[0];
+                popup_8b435cf2215897f34ffe5e13eb000747.setContent(html_8e144acee76e5c45f6d36aee6ffdd275);
+            
+        
+
+        circle_marker_057eef10826fe9140210851e26a1624d.bindPopup(popup_8b435cf2215897f34ffe5e13eb000747)
+        ;
+
+        
+    
+    
+            tile_layer_936ab8c6a7950aa5ec333a97970c550d.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            marker_cluster_4248954a9a71f3f0720f0d4e58c471e2.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            var circle_marker_e2d5b96b3a1027e25c34599b22286fbd = L.circleMarker(
+                [34.2497, -84.4894],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_4248954a9a71f3f0720f0d4e58c471e2);
+        
+    
+        var popup_6bd47eae0e075c13367bf8b33ef72c89 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_7ff9e14d53c9db2b8875fd0761f6e91f = $(`<div id="html_7ff9e14d53c9db2b8875fd0761f6e91f" style="width: 100.0%; height: 100.0%;">IP: 207.155.127.29<br>Type: Spyware<br>Severity: Medium<br>Risk Score: 49<br>Time: 2026-02-13 12:19:41</div>`)[0];
+                popup_6bd47eae0e075c13367bf8b33ef72c89.setContent(html_7ff9e14d53c9db2b8875fd0761f6e91f);
+            
+        
+
+        circle_marker_e2d5b96b3a1027e25c34599b22286fbd.bindPopup(popup_6bd47eae0e075c13367bf8b33ef72c89)
+        ;
+
+        
+    
+    
+            tile_layer_936ab8c6a7950aa5ec333a97970c550d.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            marker_cluster_4248954a9a71f3f0720f0d4e58c471e2.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            var circle_marker_9382649a88c16e71f0bd8fd728ef132e = L.circleMarker(
+                [39.0519, -77.4523],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_4248954a9a71f3f0720f0d4e58c471e2);
+        
+    
+        var popup_2e7c6749d3257edef4b7c7e92355be1b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a1e61d901f6c8ac1d466f63838c17012 = $(`<div id="html_a1e61d901f6c8ac1d466f63838c17012" style="width: 100.0%; height: 100.0%;">IP: 138.35.126.160<br>Type: BruteForce<br>Severity: High<br>Risk Score: 81<br>Time: 2026-02-13 12:19:47</div>`)[0];
+                popup_2e7c6749d3257edef4b7c7e92355be1b.setContent(html_a1e61d901f6c8ac1d466f63838c17012);
+            
+        
+
+        circle_marker_9382649a88c16e71f0bd8fd728ef132e.bindPopup(popup_2e7c6749d3257edef4b7c7e92355be1b)
+        ;
+
+        
+    
+    
+            tile_layer_936ab8c6a7950aa5ec333a97970c550d.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            marker_cluster_4248954a9a71f3f0720f0d4e58c471e2.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            var circle_marker_338e0dae29d340b1d83eddcffa870451 = L.circleMarker(
+                [64.57536106758567, 174.1592699173421],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_4248954a9a71f3f0720f0d4e58c471e2);
+        
+    
+        var popup_236846e53d399c6e42770ba849eeb01e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_87cdfac8772a34984ce712b6c279b694 = $(`<div id="html_87cdfac8772a34984ce712b6c279b694" style="width: 100.0%; height: 100.0%;">IP: 247.65.41.195<br>Type: Malware<br>Severity: High<br>Risk Score: 97<br>Time: 2026-02-13 12:19:52</div>`)[0];
+                popup_236846e53d399c6e42770ba849eeb01e.setContent(html_87cdfac8772a34984ce712b6c279b694);
+            
+        
+
+        circle_marker_338e0dae29d340b1d83eddcffa870451.bindPopup(popup_236846e53d399c6e42770ba849eeb01e)
+        ;
+
+        
+    
+    
+            tile_layer_936ab8c6a7950aa5ec333a97970c550d.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            marker_cluster_4248954a9a71f3f0720f0d4e58c471e2.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            var circle_marker_90cf7fa3fa856205309b9ebbac2343d5 = L.circleMarker(
+                [-0.6794509850773522, -142.50142349264917],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_4248954a9a71f3f0720f0d4e58c471e2);
+        
+    
+        var popup_2f1f5d28375acf8c17c233bef830a75c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_592f0ec2ea6684a5588bdc56737c6356 = $(`<div id="html_592f0ec2ea6684a5588bdc56737c6356" style="width: 100.0%; height: 100.0%;">IP: 246.233.28.255<br>Type: Phishing<br>Severity: Medium<br>Risk Score: 69<br>Time: 2026-02-13 12:19:58</div>`)[0];
+                popup_2f1f5d28375acf8c17c233bef830a75c.setContent(html_592f0ec2ea6684a5588bdc56737c6356);
+            
+        
+
+        circle_marker_90cf7fa3fa856205309b9ebbac2343d5.bindPopup(popup_2f1f5d28375acf8c17c233bef830a75c)
+        ;
+
+        
+    
+    
+            tile_layer_936ab8c6a7950aa5ec333a97970c550d.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            marker_cluster_4248954a9a71f3f0720f0d4e58c471e2.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            var circle_marker_ec3692f16e3a3550385d4088a2e9ab7a = L.circleMarker(
+                [15.599122227638077, 82.2443898395781],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_4248954a9a71f3f0720f0d4e58c471e2);
+        
+    
+        var popup_d01cd1b8339e9480b2229922835a0ba0 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_5dfa818dac3183f3fce643616376494d = $(`<div id="html_5dfa818dac3183f3fce643616376494d" style="width: 100.0%; height: 100.0%;">IP: 235.198.43.250<br>Type: Ransomware<br>Severity: High<br>Risk Score: 97<br>Time: 2026-02-13 12:20:03</div>`)[0];
+                popup_d01cd1b8339e9480b2229922835a0ba0.setContent(html_5dfa818dac3183f3fce643616376494d);
+            
+        
+
+        circle_marker_ec3692f16e3a3550385d4088a2e9ab7a.bindPopup(popup_d01cd1b8339e9480b2229922835a0ba0)
+        ;
+
+        
+    
+    
+            tile_layer_936ab8c6a7950aa5ec333a97970c550d.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            marker_cluster_4248954a9a71f3f0720f0d4e58c471e2.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            var circle_marker_bf9a3c016b8cef6d2fff8779f36c696b = L.circleMarker(
+                [40.7492, -73.9675],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_4248954a9a71f3f0720f0d4e58c471e2);
+        
+    
+        var popup_71923ac1692db04d8f3e062ef1190544 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_de02034ec0611a7749e37680540eaca3 = $(`<div id="html_de02034ec0611a7749e37680540eaca3" style="width: 100.0%; height: 100.0%;">IP: 157.150.59.94<br>Type: Spyware<br>Severity: High<br>Risk Score: 83<br>Time: 2026-02-13 12:20:09</div>`)[0];
+                popup_71923ac1692db04d8f3e062ef1190544.setContent(html_de02034ec0611a7749e37680540eaca3);
+            
+        
+
+        circle_marker_bf9a3c016b8cef6d2fff8779f36c696b.bindPopup(popup_71923ac1692db04d8f3e062ef1190544)
+        ;
+
+        
+    
+    
+            tile_layer_936ab8c6a7950aa5ec333a97970c550d.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            marker_cluster_4248954a9a71f3f0720f0d4e58c471e2.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            var circle_marker_478d03bedf94f4dcd1e1d52fb0addbf2 = L.circleMarker(
+                [39.9747, -82.8947],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_4248954a9a71f3f0720f0d4e58c471e2);
+        
+    
+        var popup_4f885072ee36a8974f96b5ca6143742b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_6d6575b78bd3ed358c1ab96aabe6f8b5 = $(`<div id="html_6d6575b78bd3ed358c1ab96aabe6f8b5" style="width: 100.0%; height: 100.0%;">IP: 7.13.223.203<br>Type: Malware<br>Severity: Low<br>Risk Score: 31<br>Time: 2026-02-13 12:20:15</div>`)[0];
+                popup_4f885072ee36a8974f96b5ca6143742b.setContent(html_6d6575b78bd3ed358c1ab96aabe6f8b5);
+            
+        
+
+        circle_marker_478d03bedf94f4dcd1e1d52fb0addbf2.bindPopup(popup_4f885072ee36a8974f96b5ca6143742b)
+        ;
+
+        
+    
+    
+            tile_layer_936ab8c6a7950aa5ec333a97970c550d.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            marker_cluster_4248954a9a71f3f0720f0d4e58c471e2.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            var circle_marker_82baad9bb0c1ceee7aba2d3e0db3a7be = L.circleMarker(
+                [41.4042, 2.0966],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_4248954a9a71f3f0720f0d4e58c471e2);
+        
+    
+        var popup_4cb7d4f4a782d42cd9984aeb6857b365 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ccbdf65a42f46935cfb5d292952c203f = $(`<div id="html_ccbdf65a42f46935cfb5d292952c203f" style="width: 100.0%; height: 100.0%;">IP: 92.119.97.58<br>Type: BruteForce<br>Severity: High<br>Risk Score: 84<br>Time: 2026-02-13 12:20:20</div>`)[0];
+                popup_4cb7d4f4a782d42cd9984aeb6857b365.setContent(html_ccbdf65a42f46935cfb5d292952c203f);
+            
+        
+
+        circle_marker_82baad9bb0c1ceee7aba2d3e0db3a7be.bindPopup(popup_4cb7d4f4a782d42cd9984aeb6857b365)
+        ;
+
+        
+    
+    
+            tile_layer_936ab8c6a7950aa5ec333a97970c550d.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            marker_cluster_4248954a9a71f3f0720f0d4e58c471e2.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            var circle_marker_4a042f887a3dbc4470db1db6271679c8 = L.circleMarker(
+                [-27.6027, -48.5541],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_4248954a9a71f3f0720f0d4e58c471e2);
+        
+    
+        var popup_e61b37ea7d5b540094c1e030a0843ab8 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a73ce4a4ee060f7829de9523f7582b5f = $(`<div id="html_a73ce4a4ee060f7829de9523f7582b5f" style="width: 100.0%; height: 100.0%;">IP: 191.36.12.56<br>Type: BruteForce<br>Severity: Low<br>Risk Score: 19<br>Time: 2026-02-13 12:20:26</div>`)[0];
+                popup_e61b37ea7d5b540094c1e030a0843ab8.setContent(html_a73ce4a4ee060f7829de9523f7582b5f);
+            
+        
+
+        circle_marker_4a042f887a3dbc4470db1db6271679c8.bindPopup(popup_e61b37ea7d5b540094c1e030a0843ab8)
+        ;
+
+        
+    
+    
+            tile_layer_936ab8c6a7950aa5ec333a97970c550d.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            marker_cluster_4248954a9a71f3f0720f0d4e58c471e2.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            var circle_marker_263c855a6ff5bea197ff45126e6e6167 = L.circleMarker(
+                [40.9515, 117.963],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_4248954a9a71f3f0720f0d4e58c471e2);
+        
+    
+        var popup_50bcfbf466f48d31a11f7e9434587b54 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e71d40f230b598f9ed1b61bb00753a12 = $(`<div id="html_e71d40f230b598f9ed1b61bb00753a12" style="width: 100.0%; height: 100.0%;">IP: 221.193.68.152<br>Type: Phishing<br>Severity: High<br>Risk Score: 91<br>Time: 2026-02-13 12:20:32</div>`)[0];
+                popup_50bcfbf466f48d31a11f7e9434587b54.setContent(html_e71d40f230b598f9ed1b61bb00753a12);
+            
+        
+
+        circle_marker_263c855a6ff5bea197ff45126e6e6167.bindPopup(popup_50bcfbf466f48d31a11f7e9434587b54)
+        ;
+
+        
+    
+    
+            tile_layer_936ab8c6a7950aa5ec333a97970c550d.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            marker_cluster_4248954a9a71f3f0720f0d4e58c471e2.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            var circle_marker_a74b1359a6b7f76c0f9546fd096255b8 = L.circleMarker(
+                [30.0825, 31.0217],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_4248954a9a71f3f0720f0d4e58c471e2);
+        
+    
+        var popup_1de830475b32cf2448b7b95fc69768e1 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d56647087f1cb88baaf8c012bdf3d7d1 = $(`<div id="html_d56647087f1cb88baaf8c012bdf3d7d1" style="width: 100.0%; height: 100.0%;">IP: 196.146.52.57<br>Type: Malware<br>Severity: Medium<br>Risk Score: 50<br>Time: 2026-02-13 12:20:37</div>`)[0];
+                popup_1de830475b32cf2448b7b95fc69768e1.setContent(html_d56647087f1cb88baaf8c012bdf3d7d1);
+            
+        
+
+        circle_marker_a74b1359a6b7f76c0f9546fd096255b8.bindPopup(popup_1de830475b32cf2448b7b95fc69768e1)
+        ;
+
+        
+    
+    
+            tile_layer_936ab8c6a7950aa5ec333a97970c550d.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            marker_cluster_4248954a9a71f3f0720f0d4e58c471e2.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            var circle_marker_77044fa0cf29f51b3d110144518e2695 = L.circleMarker(
+                [33.2487, -111.6343],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_4248954a9a71f3f0720f0d4e58c471e2);
+        
+    
+        var popup_e94a1e39579b4af75c0fe2117e02e6b9 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_66a2c6f7bf03b92e7bdaa31943b51615 = $(`<div id="html_66a2c6f7bf03b92e7bdaa31943b51615" style="width: 100.0%; height: 100.0%;">IP: 68.98.237.193<br>Type: Ransomware<br>Severity: Medium<br>Risk Score: 77<br>Time: 2026-02-13 12:20:43</div>`)[0];
+                popup_e94a1e39579b4af75c0fe2117e02e6b9.setContent(html_66a2c6f7bf03b92e7bdaa31943b51615);
+            
+        
+
+        circle_marker_77044fa0cf29f51b3d110144518e2695.bindPopup(popup_e94a1e39579b4af75c0fe2117e02e6b9)
+        ;
+
+        
+    
+    
+            tile_layer_936ab8c6a7950aa5ec333a97970c550d.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            marker_cluster_4248954a9a71f3f0720f0d4e58c471e2.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            var circle_marker_6d8489b93b20a31d5d894b0c83a5381e = L.circleMarker(
+                [-36.089323571224924, -84.94295243891402],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_4248954a9a71f3f0720f0d4e58c471e2);
+        
+    
+        var popup_1b6e2b20bf9280fc2b8566c032403072 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_579aa7a720527f99db357882d21c75bc = $(`<div id="html_579aa7a720527f99db357882d21c75bc" style="width: 100.0%; height: 100.0%;">IP: 244.241.89.74<br>Type: Malware<br>Severity: Low<br>Risk Score: 36<br>Time: 2026-02-13 12:20:48</div>`)[0];
+                popup_1b6e2b20bf9280fc2b8566c032403072.setContent(html_579aa7a720527f99db357882d21c75bc);
+            
+        
+
+        circle_marker_6d8489b93b20a31d5d894b0c83a5381e.bindPopup(popup_1b6e2b20bf9280fc2b8566c032403072)
+        ;
+
+        
+    
+    
+            tile_layer_936ab8c6a7950aa5ec333a97970c550d.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            marker_cluster_4248954a9a71f3f0720f0d4e58c471e2.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            var circle_marker_ef8283f5b924c6661a25883a85dd0dee = L.circleMarker(
+                [32.814, -96.8378],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_4248954a9a71f3f0720f0d4e58c471e2);
+        
+    
+        var popup_33afaf20db0781f21bed20556c8222cc = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_08d82aea4655d8150f0066fc7a3d9d08 = $(`<div id="html_08d82aea4655d8150f0066fc7a3d9d08" style="width: 100.0%; height: 100.0%;">IP: 32.129.129.123<br>Type: Phishing<br>Severity: Low<br>Risk Score: 18<br>Time: 2026-02-13 12:20:54</div>`)[0];
+                popup_33afaf20db0781f21bed20556c8222cc.setContent(html_08d82aea4655d8150f0066fc7a3d9d08);
+            
+        
+
+        circle_marker_ef8283f5b924c6661a25883a85dd0dee.bindPopup(popup_33afaf20db0781f21bed20556c8222cc)
+        ;
+
+        
+    
+    
+            tile_layer_936ab8c6a7950aa5ec333a97970c550d.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            marker_cluster_4248954a9a71f3f0720f0d4e58c471e2.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            var circle_marker_5d9ce4d384356ffd628bbe3d89bdc04b = L.circleMarker(
+                [23.1317, 113.266],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_4248954a9a71f3f0720f0d4e58c471e2);
+        
+    
+        var popup_2a3f05b3d5ca615a5548da060f1f11d5 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a023be17179960eb835ea9ab8d53c86e = $(`<div id="html_a023be17179960eb835ea9ab8d53c86e" style="width: 100.0%; height: 100.0%;">IP: 58.61.157.86<br>Type: Malware<br>Severity: Medium<br>Risk Score: 73<br>Time: 2026-02-13 12:21:00</div>`)[0];
+                popup_2a3f05b3d5ca615a5548da060f1f11d5.setContent(html_a023be17179960eb835ea9ab8d53c86e);
+            
+        
+
+        circle_marker_5d9ce4d384356ffd628bbe3d89bdc04b.bindPopup(popup_2a3f05b3d5ca615a5548da060f1f11d5)
+        ;
+
+        
+    
+    
+            tile_layer_936ab8c6a7950aa5ec333a97970c550d.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            marker_cluster_4248954a9a71f3f0720f0d4e58c471e2.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            var circle_marker_43d7c2f69fb30f868b205bc4eeffa76d = L.circleMarker(
+                [-53.40408147458335, -74.44009257454297],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_4248954a9a71f3f0720f0d4e58c471e2);
+        
+    
+        var popup_880ab39967fea7610490fd0833833134 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_27422363b36e108ff43c44f2605fecef = $(`<div id="html_27422363b36e108ff43c44f2605fecef" style="width: 100.0%; height: 100.0%;">IP: 251.204.199.192<br>Type: Ransomware<br>Severity: High<br>Risk Score: 95<br>Time: 2026-02-13 12:21:06</div>`)[0];
+                popup_880ab39967fea7610490fd0833833134.setContent(html_27422363b36e108ff43c44f2605fecef);
+            
+        
+
+        circle_marker_43d7c2f69fb30f868b205bc4eeffa76d.bindPopup(popup_880ab39967fea7610490fd0833833134)
+        ;
+
+        
+    
+    
+            tile_layer_936ab8c6a7950aa5ec333a97970c550d.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            marker_cluster_4248954a9a71f3f0720f0d4e58c471e2.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            var circle_marker_c7219528858290f9a637ae95747b08b0 = L.circleMarker(
+                [-37.8141, 144.963],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_4248954a9a71f3f0720f0d4e58c471e2);
+        
+    
+        var popup_9271e65232dd4f1942c8af297bba76c1 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_904431f7eba397490063712ba1631e11 = $(`<div id="html_904431f7eba397490063712ba1631e11" style="width: 100.0%; height: 100.0%;">IP: 165.142.41.92<br>Type: BruteForce<br>Severity: Medium<br>Risk Score: 69<br>Time: 2026-02-13 12:21:11</div>`)[0];
+                popup_9271e65232dd4f1942c8af297bba76c1.setContent(html_904431f7eba397490063712ba1631e11);
+            
+        
+
+        circle_marker_c7219528858290f9a637ae95747b08b0.bindPopup(popup_9271e65232dd4f1942c8af297bba76c1)
+        ;
+
+        
+    
+    
+            tile_layer_936ab8c6a7950aa5ec333a97970c550d.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            marker_cluster_4248954a9a71f3f0720f0d4e58c471e2.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            var circle_marker_33f4c2743309c8e183d94210a1e045e0 = L.circleMarker(
+                [34.0462, -118.259],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_4248954a9a71f3f0720f0d4e58c471e2);
+        
+    
+        var popup_838502f926f36a1b941745f18930d45f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_018df781488c418dc0077b6fb7afc8c9 = $(`<div id="html_018df781488c418dc0077b6fb7afc8c9" style="width: 100.0%; height: 100.0%;">IP: 148.153.242.163<br>Type: Spyware<br>Severity: Medium<br>Risk Score: 55<br>Time: 2026-02-13 12:21:17</div>`)[0];
+                popup_838502f926f36a1b941745f18930d45f.setContent(html_018df781488c418dc0077b6fb7afc8c9);
+            
+        
+
+        circle_marker_33f4c2743309c8e183d94210a1e045e0.bindPopup(popup_838502f926f36a1b941745f18930d45f)
+        ;
+
+        
+    
+    
+            tile_layer_936ab8c6a7950aa5ec333a97970c550d.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            marker_cluster_4248954a9a71f3f0720f0d4e58c471e2.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            var circle_marker_d8fc45653203214e722afa73a9aafbd0 = L.circleMarker(
+                [47.4815, -122.246],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_4248954a9a71f3f0720f0d4e58c471e2);
+        
+    
+        var popup_3ed8978adcb4cb76bf9cc25ced885e7b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_db3fcf0ab8843a7474a0b14ac1f122bb = $(`<div id="html_db3fcf0ab8843a7474a0b14ac1f122bb" style="width: 100.0%; height: 100.0%;">IP: 165.178.166.56<br>Type: Malware<br>Severity: Low<br>Risk Score: 38<br>Time: 2026-02-13 12:21:22</div>`)[0];
+                popup_3ed8978adcb4cb76bf9cc25ced885e7b.setContent(html_db3fcf0ab8843a7474a0b14ac1f122bb);
+            
+        
+
+        circle_marker_d8fc45653203214e722afa73a9aafbd0.bindPopup(popup_3ed8978adcb4cb76bf9cc25ced885e7b)
+        ;
+
+        
+    
+    
+            tile_layer_936ab8c6a7950aa5ec333a97970c550d.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            marker_cluster_4248954a9a71f3f0720f0d4e58c471e2.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            var circle_marker_1dd8b092a4707692eb723b98867d0873 = L.circleMarker(
+                [51.5074, -0.127758],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_4248954a9a71f3f0720f0d4e58c471e2);
+        
+    
+        var popup_7d5de4717bb84a7e82afd0c4996a854a = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_1aaa67b5ae26b2a916fa86bfb616d4a2 = $(`<div id="html_1aaa67b5ae26b2a916fa86bfb616d4a2" style="width: 100.0%; height: 100.0%;">IP: 25.71.113.166<br>Type: BruteForce<br>Severity: Medium<br>Risk Score: 55<br>Time: 2026-02-13 12:21:28</div>`)[0];
+                popup_7d5de4717bb84a7e82afd0c4996a854a.setContent(html_1aaa67b5ae26b2a916fa86bfb616d4a2);
+            
+        
+
+        circle_marker_1dd8b092a4707692eb723b98867d0873.bindPopup(popup_7d5de4717bb84a7e82afd0c4996a854a)
+        ;
+
+        
+    
+    
+            tile_layer_936ab8c6a7950aa5ec333a97970c550d.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            marker_cluster_4248954a9a71f3f0720f0d4e58c471e2.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            var circle_marker_1ebb7b8b595427352757db049488be97 = L.circleMarker(
+                [-36.8542, 174.764],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_4248954a9a71f3f0720f0d4e58c471e2);
+        
+    
+        var popup_e380f2e993b262bd23c10402f86348bc = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a8972ff627df5c04a4f6c2a3a59091d5 = $(`<div id="html_a8972ff627df5c04a4f6c2a3a59091d5" style="width: 100.0%; height: 100.0%;">IP: 122.62.235.161<br>Type: Spyware<br>Severity: High<br>Risk Score: 84<br>Time: 2026-02-13 12:21:34</div>`)[0];
+                popup_e380f2e993b262bd23c10402f86348bc.setContent(html_a8972ff627df5c04a4f6c2a3a59091d5);
+            
+        
+
+        circle_marker_1ebb7b8b595427352757db049488be97.bindPopup(popup_e380f2e993b262bd23c10402f86348bc)
+        ;
+
+        
+    
+    
+            tile_layer_936ab8c6a7950aa5ec333a97970c550d.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            marker_cluster_4248954a9a71f3f0720f0d4e58c471e2.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            var circle_marker_27541b349c68ba252a7a418cd91f4570 = L.circleMarker(
+                [33.9558, -118.3893],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_4248954a9a71f3f0720f0d4e58c471e2);
+        
+    
+        var popup_a7698fa325d0550d5ba5392bea623924 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_1113327ef47582624d6a1bbebed2bc5d = $(`<div id="html_1113327ef47582624d6a1bbebed2bc5d" style="width: 100.0%; height: 100.0%;">IP: 157.242.124.241<br>Type: Phishing<br>Severity: Low<br>Risk Score: 23<br>Time: 2026-02-13 12:21:39</div>`)[0];
+                popup_a7698fa325d0550d5ba5392bea623924.setContent(html_1113327ef47582624d6a1bbebed2bc5d);
+            
+        
+
+        circle_marker_27541b349c68ba252a7a418cd91f4570.bindPopup(popup_a7698fa325d0550d5ba5392bea623924)
+        ;
+
+        
+    
+    
+            tile_layer_936ab8c6a7950aa5ec333a97970c550d.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            marker_cluster_4248954a9a71f3f0720f0d4e58c471e2.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            var circle_marker_d5ad091ff3f95843c618be7c2b4a0634 = L.circleMarker(
+                [40.7357, -74.1724],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_4248954a9a71f3f0720f0d4e58c471e2);
+        
+    
+        var popup_d95b9c303826fe6893339f6829fd677e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_1c9fe4c892c62980f270fb15967cb58a = $(`<div id="html_1c9fe4c892c62980f270fb15967cb58a" style="width: 100.0%; height: 100.0%;">IP: 184.114.253.229<br>Type: Phishing<br>Severity: Medium<br>Risk Score: 71<br>Time: 2026-02-13 12:21:45</div>`)[0];
+                popup_d95b9c303826fe6893339f6829fd677e.setContent(html_1c9fe4c892c62980f270fb15967cb58a);
+            
+        
+
+        circle_marker_d5ad091ff3f95843c618be7c2b4a0634.bindPopup(popup_d95b9c303826fe6893339f6829fd677e)
+        ;
+
+        
+    
+    
+            tile_layer_936ab8c6a7950aa5ec333a97970c550d.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            marker_cluster_4248954a9a71f3f0720f0d4e58c471e2.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            var circle_marker_69cac4a1d37f2785f589a4b8d66522e0 = L.circleMarker(
+                [37.974, -122.033],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_4248954a9a71f3f0720f0d4e58c471e2);
+        
+    
+        var popup_821ae53c7ea1ace54085c62c4dcd6bed = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b3222c84b59d212f217d5ecd340ae5bb = $(`<div id="html_b3222c84b59d212f217d5ecd340ae5bb" style="width: 100.0%; height: 100.0%;">IP: 171.146.0.68<br>Type: Malware<br>Severity: Low<br>Risk Score: 27<br>Time: 2026-02-13 12:21:51</div>`)[0];
+                popup_821ae53c7ea1ace54085c62c4dcd6bed.setContent(html_b3222c84b59d212f217d5ecd340ae5bb);
+            
+        
+
+        circle_marker_69cac4a1d37f2785f589a4b8d66522e0.bindPopup(popup_821ae53c7ea1ace54085c62c4dcd6bed)
+        ;
+
+        
+    
+    
+            tile_layer_936ab8c6a7950aa5ec333a97970c550d.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            marker_cluster_4248954a9a71f3f0720f0d4e58c471e2.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            var circle_marker_34200a14c4a07cf0c56449b76bb9ff8b = L.circleMarker(
+                [41.8995, -87.9403],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_4248954a9a71f3f0720f0d4e58c471e2);
+        
+    
+        var popup_b38c3007f0c85520219466265536274a = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ac6e48d2f7e4fd7e819ac37e4be42534 = $(`<div id="html_ac6e48d2f7e4fd7e819ac37e4be42534" style="width: 100.0%; height: 100.0%;">IP: 99.91.94.152<br>Type: Malware<br>Severity: High<br>Risk Score: 96<br>Time: 2026-02-13 12:21:56</div>`)[0];
+                popup_b38c3007f0c85520219466265536274a.setContent(html_ac6e48d2f7e4fd7e819ac37e4be42534);
+            
+        
+
+        circle_marker_34200a14c4a07cf0c56449b76bb9ff8b.bindPopup(popup_b38c3007f0c85520219466265536274a)
+        ;
+
+        
+    
+    
+            tile_layer_936ab8c6a7950aa5ec333a97970c550d.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            marker_cluster_4248954a9a71f3f0720f0d4e58c471e2.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            var circle_marker_c600bac1455968bffc80cf7fc5292b88 = L.circleMarker(
+                [-34.6168, -58.3681],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_4248954a9a71f3f0720f0d4e58c471e2);
+        
+    
+        var popup_50071fdc5e92e4be3cebffb06ad13106 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e0a5e302ec857c441d0e0e94ec838b10 = $(`<div id="html_e0a5e302ec857c441d0e0e94ec838b10" style="width: 100.0%; height: 100.0%;">IP: 186.38.120.62<br>Type: BruteForce<br>Severity: Medium<br>Risk Score: 41<br>Time: 2026-02-13 12:22:02</div>`)[0];
+                popup_50071fdc5e92e4be3cebffb06ad13106.setContent(html_e0a5e302ec857c441d0e0e94ec838b10);
+            
+        
+
+        circle_marker_c600bac1455968bffc80cf7fc5292b88.bindPopup(popup_50071fdc5e92e4be3cebffb06ad13106)
+        ;
+
+        
+    
+    
+            tile_layer_936ab8c6a7950aa5ec333a97970c550d.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            marker_cluster_4248954a9a71f3f0720f0d4e58c471e2.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            var circle_marker_8db7f50d7a8e5b81b53827eb6c0078fa = L.circleMarker(
+                [47.4979, 19.0402],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_4248954a9a71f3f0720f0d4e58c471e2);
+        
+    
+        var popup_586e19b9cbc7addc2be589536f72ea8c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f72394180fc0c627ee04c5db36d8b87a = $(`<div id="html_f72394180fc0c627ee04c5db36d8b87a" style="width: 100.0%; height: 100.0%;">IP: 18.239.251.3<br>Type: Spyware<br>Severity: Medium<br>Risk Score: 60<br>Time: 2026-02-13 12:22:08</div>`)[0];
+                popup_586e19b9cbc7addc2be589536f72ea8c.setContent(html_f72394180fc0c627ee04c5db36d8b87a);
+            
+        
+
+        circle_marker_8db7f50d7a8e5b81b53827eb6c0078fa.bindPopup(popup_586e19b9cbc7addc2be589536f72ea8c)
+        ;
+
+        
+    
+    
+            tile_layer_936ab8c6a7950aa5ec333a97970c550d.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            marker_cluster_4248954a9a71f3f0720f0d4e58c471e2.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            var circle_marker_7e123d171640e015472a2852c556d301 = L.circleMarker(
+                [-34.9309, -57.9417],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_4248954a9a71f3f0720f0d4e58c471e2);
+        
+    
+        var popup_2ebcfa7c0df48cbd9c56a4f404b1c948 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_69abf9c9552008e24953538ba62a1811 = $(`<div id="html_69abf9c9552008e24953538ba62a1811" style="width: 100.0%; height: 100.0%;">IP: 181.228.126.230<br>Type: Phishing<br>Severity: High<br>Risk Score: 92<br>Time: 2026-02-13 12:22:14</div>`)[0];
+                popup_2ebcfa7c0df48cbd9c56a4f404b1c948.setContent(html_69abf9c9552008e24953538ba62a1811);
+            
+        
+
+        circle_marker_7e123d171640e015472a2852c556d301.bindPopup(popup_2ebcfa7c0df48cbd9c56a4f404b1c948)
+        ;
+
+        
+    
+    
+            tile_layer_936ab8c6a7950aa5ec333a97970c550d.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            marker_cluster_4248954a9a71f3f0720f0d4e58c471e2.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            var circle_marker_f284494f656ed78aa68959270b995951 = L.circleMarker(
+                [-46.30661482269207, 116.15322231899466],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_4248954a9a71f3f0720f0d4e58c471e2);
+        
+    
+        var popup_5bae5224b1575ff48bcba3108ec397bf = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_88842cc696822d79a392cb7bfadc04c5 = $(`<div id="html_88842cc696822d79a392cb7bfadc04c5" style="width: 100.0%; height: 100.0%;">IP: 245.119.207.249<br>Type: Phishing<br>Severity: Medium<br>Risk Score: 52<br>Time: 2026-02-13 12:22:19</div>`)[0];
+                popup_5bae5224b1575ff48bcba3108ec397bf.setContent(html_88842cc696822d79a392cb7bfadc04c5);
+            
+        
+
+        circle_marker_f284494f656ed78aa68959270b995951.bindPopup(popup_5bae5224b1575ff48bcba3108ec397bf)
+        ;
+
+        
+    
+    
+            tile_layer_936ab8c6a7950aa5ec333a97970c550d.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            marker_cluster_4248954a9a71f3f0720f0d4e58c471e2.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            var circle_marker_4a0662e0ebdc668c3aa3aba1053b0b77 = L.circleMarker(
+                [47.6733, -122.129],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_4248954a9a71f3f0720f0d4e58c471e2);
+        
+    
+        var popup_ca5d046f03d81e90043b60d0a669464a = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_915d86fb0e448acd73f2bf36f61e0232 = $(`<div id="html_915d86fb0e448acd73f2bf36f61e0232" style="width: 100.0%; height: 100.0%;">IP: 216.42.245.173<br>Type: Spyware<br>Severity: High<br>Risk Score: 82<br>Time: 2026-02-13 12:22:25</div>`)[0];
+                popup_ca5d046f03d81e90043b60d0a669464a.setContent(html_915d86fb0e448acd73f2bf36f61e0232);
+            
+        
+
+        circle_marker_4a0662e0ebdc668c3aa3aba1053b0b77.bindPopup(popup_ca5d046f03d81e90043b60d0a669464a)
+        ;
+
+        
+    
+    
+            tile_layer_936ab8c6a7950aa5ec333a97970c550d.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            marker_cluster_4248954a9a71f3f0720f0d4e58c471e2.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            var circle_marker_3bf09ea4e997db8e7055756e432bbc18 = L.circleMarker(
+                [32.5891, -92.0664],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_4248954a9a71f3f0720f0d4e58c471e2);
+        
+    
+        var popup_b2b76b13a9542cab2dd110808bb22e89 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_31b709742680d7691a1e9d290c60b41c = $(`<div id="html_31b709742680d7691a1e9d290c60b41c" style="width: 100.0%; height: 100.0%;">IP: 148.156.4.171<br>Type: Phishing<br>Severity: Medium<br>Risk Score: 57<br>Time: 2026-02-13 12:22:31</div>`)[0];
+                popup_b2b76b13a9542cab2dd110808bb22e89.setContent(html_31b709742680d7691a1e9d290c60b41c);
+            
+        
+
+        circle_marker_3bf09ea4e997db8e7055756e432bbc18.bindPopup(popup_b2b76b13a9542cab2dd110808bb22e89)
+        ;
+
+        
+    
+    
+            tile_layer_936ab8c6a7950aa5ec333a97970c550d.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            marker_cluster_4248954a9a71f3f0720f0d4e58c471e2.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            var circle_marker_d9c19fbeafcebf33589c1da1469dfcc4 = L.circleMarker(
+                [29.8738, -95.5233],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_4248954a9a71f3f0720f0d4e58c471e2);
+        
+    
+        var popup_08e5a5d33cc7cd612a8d730584ab572e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_8b930483042c21df3b663d1f1d032d9b = $(`<div id="html_8b930483042c21df3b663d1f1d032d9b" style="width: 100.0%; height: 100.0%;">IP: 97.150.63.199<br>Type: Malware<br>Severity: Medium<br>Risk Score: 69<br>Time: 2026-02-13 12:22:36</div>`)[0];
+                popup_08e5a5d33cc7cd612a8d730584ab572e.setContent(html_8b930483042c21df3b663d1f1d032d9b);
+            
+        
+
+        circle_marker_d9c19fbeafcebf33589c1da1469dfcc4.bindPopup(popup_08e5a5d33cc7cd612a8d730584ab572e)
+        ;
+
+        
+    
+    
+            tile_layer_936ab8c6a7950aa5ec333a97970c550d.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            marker_cluster_4248954a9a71f3f0720f0d4e58c471e2.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            var circle_marker_af96bf96592db8d152caaa0e05b36176 = L.circleMarker(
+                [31.7674, 35.2186],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_4248954a9a71f3f0720f0d4e58c471e2);
+        
+    
+        var popup_6e324ce6a578bedc10007e8df207b6b0 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_83b312623f64c379290b8626f2ba8b02 = $(`<div id="html_83b312623f64c379290b8626f2ba8b02" style="width: 100.0%; height: 100.0%;">IP: 5.144.49.77<br>Type: Spyware<br>Severity: Medium<br>Risk Score: 77<br>Time: 2026-02-13 12:22:42</div>`)[0];
+                popup_6e324ce6a578bedc10007e8df207b6b0.setContent(html_83b312623f64c379290b8626f2ba8b02);
+            
+        
+
+        circle_marker_af96bf96592db8d152caaa0e05b36176.bindPopup(popup_6e324ce6a578bedc10007e8df207b6b0)
+        ;
+
+        
+    
+    
+            tile_layer_936ab8c6a7950aa5ec333a97970c550d.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            marker_cluster_4248954a9a71f3f0720f0d4e58c471e2.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            var circle_marker_52342e244c855af85736aef685f39089 = L.circleMarker(
+                [-22.2635, -49.1364],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_4248954a9a71f3f0720f0d4e58c471e2);
+        
+    
+        var popup_c87b023f90d810ab49a0f720248bbf73 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_01aee1d82cd282e7af3f6d6c926d6924 = $(`<div id="html_01aee1d82cd282e7af3f6d6c926d6924" style="width: 100.0%; height: 100.0%;">IP: 179.235.8.177<br>Type: Spyware<br>Severity: Low<br>Risk Score: 10<br>Time: 2026-02-13 12:22:48</div>`)[0];
+                popup_c87b023f90d810ab49a0f720248bbf73.setContent(html_01aee1d82cd282e7af3f6d6c926d6924);
+            
+        
+
+        circle_marker_52342e244c855af85736aef685f39089.bindPopup(popup_c87b023f90d810ab49a0f720248bbf73)
+        ;
+
+        
+    
+    
+            tile_layer_936ab8c6a7950aa5ec333a97970c550d.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            marker_cluster_4248954a9a71f3f0720f0d4e58c471e2.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            var circle_marker_585679442bcee70745291b582ad3ae06 = L.circleMarker(
+                [57.7089, 11.9746],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_4248954a9a71f3f0720f0d4e58c471e2);
+        
+    
+        var popup_c19b5e52ecbe1dab2bcca5cd979d24fb = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_9c99d206c635dbff57ebb05eed2c2d1d = $(`<div id="html_9c99d206c635dbff57ebb05eed2c2d1d" style="width: 100.0%; height: 100.0%;">IP: 153.112.142.9<br>Type: Ransomware<br>Severity: Low<br>Risk Score: 27<br>Time: 2026-02-13 12:22:53</div>`)[0];
+                popup_c19b5e52ecbe1dab2bcca5cd979d24fb.setContent(html_9c99d206c635dbff57ebb05eed2c2d1d);
+            
+        
+
+        circle_marker_585679442bcee70745291b582ad3ae06.bindPopup(popup_c19b5e52ecbe1dab2bcca5cd979d24fb)
+        ;
+
+        
+    
+    
+            tile_layer_936ab8c6a7950aa5ec333a97970c550d.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            marker_cluster_4248954a9a71f3f0720f0d4e58c471e2.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            var circle_marker_1984c27b5b49a7754d6bb8964956ce4e = L.circleMarker(
+                [47.4815, -122.246],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_4248954a9a71f3f0720f0d4e58c471e2);
+        
+    
+        var popup_1a5cf5638bbe6cf0ac8d7cf5f7d0235e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_602852a2b20eb378ddbc65c89e9d5171 = $(`<div id="html_602852a2b20eb378ddbc65c89e9d5171" style="width: 100.0%; height: 100.0%;">IP: 56.39.222.140<br>Type: Phishing<br>Severity: High<br>Risk Score: 98<br>Time: 2026-02-13 12:22:59</div>`)[0];
+                popup_1a5cf5638bbe6cf0ac8d7cf5f7d0235e.setContent(html_602852a2b20eb378ddbc65c89e9d5171);
+            
+        
+
+        circle_marker_1984c27b5b49a7754d6bb8964956ce4e.bindPopup(popup_1a5cf5638bbe6cf0ac8d7cf5f7d0235e)
+        ;
+
+        
+    
+    
+            tile_layer_936ab8c6a7950aa5ec333a97970c550d.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            marker_cluster_4248954a9a71f3f0720f0d4e58c471e2.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            var circle_marker_57668cd8621b750647756abe6358d902 = L.circleMarker(
+                [48.8575, 2.35138],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_4248954a9a71f3f0720f0d4e58c471e2);
+        
+    
+        var popup_38c144327044f275621ba650371771cb = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_cfc6bfafd20c0e56a8eaa7cc13a22bae = $(`<div id="html_cfc6bfafd20c0e56a8eaa7cc13a22bae" style="width: 100.0%; height: 100.0%;">IP: 88.143.118.5<br>Type: BruteForce<br>Severity: Low<br>Risk Score: 23<br>Time: 2026-02-13 12:23:05</div>`)[0];
+                popup_38c144327044f275621ba650371771cb.setContent(html_cfc6bfafd20c0e56a8eaa7cc13a22bae);
+            
+        
+
+        circle_marker_57668cd8621b750647756abe6358d902.bindPopup(popup_38c144327044f275621ba650371771cb)
+        ;
+
+        
+    
+    
+            tile_layer_936ab8c6a7950aa5ec333a97970c550d.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            marker_cluster_4248954a9a71f3f0720f0d4e58c471e2.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            var circle_marker_128a39dabe9c7e5d9d99dcd96f4d8a6f = L.circleMarker(
+                [50.9178, 6.8882],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_4248954a9a71f3f0720f0d4e58c471e2);
+        
+    
+        var popup_15b459740769f6aae8cd757e4ddf4543 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e875cacecb76df31cb4c8909bc479942 = $(`<div id="html_e875cacecb76df31cb4c8909bc479942" style="width: 100.0%; height: 100.0%;">IP: 134.95.233.54<br>Type: BruteForce<br>Severity: Low<br>Risk Score: 13<br>Time: 2026-02-13 12:23:10</div>`)[0];
+                popup_15b459740769f6aae8cd757e4ddf4543.setContent(html_e875cacecb76df31cb4c8909bc479942);
+            
+        
+
+        circle_marker_128a39dabe9c7e5d9d99dcd96f4d8a6f.bindPopup(popup_15b459740769f6aae8cd757e4ddf4543)
+        ;
+
+        
+    
+    
+            tile_layer_936ab8c6a7950aa5ec333a97970c550d.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            marker_cluster_4248954a9a71f3f0720f0d4e58c471e2.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            var circle_marker_d3d92806b71927aa4c07266fc5fcd174 = L.circleMarker(
+                [41.9173, -87.8956],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_4248954a9a71f3f0720f0d4e58c471e2);
+        
+    
+        var popup_abeba47aa5d40b214a8009d0b7eab4fd = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_dc3efa8c0cbdcc9105d38375996e7eb5 = $(`<div id="html_dc3efa8c0cbdcc9105d38375996e7eb5" style="width: 100.0%; height: 100.0%;">IP: 50.137.66.82<br>Type: Malware<br>Severity: Low<br>Risk Score: 16<br>Time: 2026-02-13 12:23:16</div>`)[0];
+                popup_abeba47aa5d40b214a8009d0b7eab4fd.setContent(html_dc3efa8c0cbdcc9105d38375996e7eb5);
+            
+        
+
+        circle_marker_d3d92806b71927aa4c07266fc5fcd174.bindPopup(popup_abeba47aa5d40b214a8009d0b7eab4fd)
+        ;
+
+        
+    
+    
+            tile_layer_936ab8c6a7950aa5ec333a97970c550d.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            marker_cluster_4248954a9a71f3f0720f0d4e58c471e2.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            var circle_marker_94f3de12a412d3dbcabc45b06bd76cbc = L.circleMarker(
+                [41.2619, -95.8608],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_4248954a9a71f3f0720f0d4e58c471e2);
+        
+    
+        var popup_335f250ae224406b91f0c362255df8da = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_1928890605c3e054c6836337c4b7d501 = $(`<div id="html_1928890605c3e054c6836337c4b7d501" style="width: 100.0%; height: 100.0%;">IP: 34.10.229.241<br>Type: Ransomware<br>Severity: Medium<br>Risk Score: 63<br>Time: 2026-02-13 12:23:22</div>`)[0];
+                popup_335f250ae224406b91f0c362255df8da.setContent(html_1928890605c3e054c6836337c4b7d501);
+            
+        
+
+        circle_marker_94f3de12a412d3dbcabc45b06bd76cbc.bindPopup(popup_335f250ae224406b91f0c362255df8da)
+        ;
+
+        
+    
+    
+            tile_layer_936ab8c6a7950aa5ec333a97970c550d.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            marker_cluster_4248954a9a71f3f0720f0d4e58c471e2.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            var circle_marker_13cfce6361842e9532becb5e624b64d5 = L.circleMarker(
+                [-33.8896, 151.243],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_4248954a9a71f3f0720f0d4e58c471e2);
+        
+    
+        var popup_187fe1d4f9aa977a8f52841bef4ce67a = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_9d4d929fc2bffc30bb304d22b2f45e6b = $(`<div id="html_9d4d929fc2bffc30bb304d22b2f45e6b" style="width: 100.0%; height: 100.0%;">IP: 203.34.43.161<br>Type: Malware<br>Severity: High<br>Risk Score: 81<br>Time: 2026-02-13 12:23:27</div>`)[0];
+                popup_187fe1d4f9aa977a8f52841bef4ce67a.setContent(html_9d4d929fc2bffc30bb304d22b2f45e6b);
+            
+        
+
+        circle_marker_13cfce6361842e9532becb5e624b64d5.bindPopup(popup_187fe1d4f9aa977a8f52841bef4ce67a)
+        ;
+
+        
+    
+    
+            tile_layer_936ab8c6a7950aa5ec333a97970c550d.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            marker_cluster_4248954a9a71f3f0720f0d4e58c471e2.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            var circle_marker_e0aa30c6d0a06499b18a3bd6e0b1f435 = L.circleMarker(
+                [38.6783, -121.79],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_4248954a9a71f3f0720f0d4e58c471e2);
+        
+    
+        var popup_3722345612836115b66016823b10eacf = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_76c2e4403e867ef66e6426d5a79679c7 = $(`<div id="html_76c2e4403e867ef66e6426d5a79679c7" style="width: 100.0%; height: 100.0%;">IP: 141.174.193.168<br>Type: Ransomware<br>Severity: Low<br>Risk Score: 37<br>Time: 2026-02-13 12:23:33</div>`)[0];
+                popup_3722345612836115b66016823b10eacf.setContent(html_76c2e4403e867ef66e6426d5a79679c7);
+            
+        
+
+        circle_marker_e0aa30c6d0a06499b18a3bd6e0b1f435.bindPopup(popup_3722345612836115b66016823b10eacf)
+        ;
+
+        
+    
+    
+            tile_layer_936ab8c6a7950aa5ec333a97970c550d.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            marker_cluster_4248954a9a71f3f0720f0d4e58c471e2.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            var circle_marker_3c22c81593c13cff17ee240eb0cd37e1 = L.circleMarker(
+                [-23.5558, -46.6396],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_4248954a9a71f3f0720f0d4e58c471e2);
+        
+    
+        var popup_d5cb5db7de138a6f66870f7159964a3c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_6f031bac3d30ce44d0e401e1f5c6797e = $(`<div id="html_6f031bac3d30ce44d0e401e1f5c6797e" style="width: 100.0%; height: 100.0%;">IP: 179.100.252.241<br>Type: Phishing<br>Severity: Low<br>Risk Score: 14<br>Time: 2026-02-13 12:23:39</div>`)[0];
+                popup_d5cb5db7de138a6f66870f7159964a3c.setContent(html_6f031bac3d30ce44d0e401e1f5c6797e);
+            
+        
+
+        circle_marker_3c22c81593c13cff17ee240eb0cd37e1.bindPopup(popup_d5cb5db7de138a6f66870f7159964a3c)
+        ;
+
+        
+    
+    
+            tile_layer_936ab8c6a7950aa5ec333a97970c550d.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            marker_cluster_4248954a9a71f3f0720f0d4e58c471e2.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            var circle_marker_ee58f3c14de877396279b556e631a8f7 = L.circleMarker(
+                [48.9417, 9.1153],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_4248954a9a71f3f0720f0d4e58c471e2);
+        
+    
+        var popup_e92861cabe03ce07d57ef93cc7d86d62 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a675eeb717646f6fba33a0ebceba7209 = $(`<div id="html_a675eeb717646f6fba33a0ebceba7209" style="width: 100.0%; height: 100.0%;">IP: 217.229.172.223<br>Type: BruteForce<br>Severity: Low<br>Risk Score: 7<br>Time: 2026-02-13 12:23:45</div>`)[0];
+                popup_e92861cabe03ce07d57ef93cc7d86d62.setContent(html_a675eeb717646f6fba33a0ebceba7209);
+            
+        
+
+        circle_marker_ee58f3c14de877396279b556e631a8f7.bindPopup(popup_e92861cabe03ce07d57ef93cc7d86d62)
+        ;
+
+        
+    
+    
+            tile_layer_936ab8c6a7950aa5ec333a97970c550d.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            marker_cluster_4248954a9a71f3f0720f0d4e58c471e2.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            var circle_marker_ae37ef7b9ad8a0c4014a3f2103edc4f0 = L.circleMarker(
+                [-1.28642, 36.8198],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_4248954a9a71f3f0720f0d4e58c471e2);
+        
+    
+        var popup_9f567348c2dbcf286e323dacc0fdfe49 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_6303f27eaa70db3cf63b3ec1480fbf51 = $(`<div id="html_6303f27eaa70db3cf63b3ec1480fbf51" style="width: 100.0%; height: 100.0%;">IP: 154.122.116.207<br>Type: Phishing<br>Severity: High<br>Risk Score: 96<br>Time: 2026-02-13 12:23:50</div>`)[0];
+                popup_9f567348c2dbcf286e323dacc0fdfe49.setContent(html_6303f27eaa70db3cf63b3ec1480fbf51);
+            
+        
+
+        circle_marker_ae37ef7b9ad8a0c4014a3f2103edc4f0.bindPopup(popup_9f567348c2dbcf286e323dacc0fdfe49)
+        ;
+
+        
+    
+    
+            tile_layer_936ab8c6a7950aa5ec333a97970c550d.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            marker_cluster_4248954a9a71f3f0720f0d4e58c471e2.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            var circle_marker_b6bc19849fe4c1cd44d6f66d0c2faf44 = L.circleMarker(
+                [50.9341, 4.0392],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_4248954a9a71f3f0720f0d4e58c471e2);
+        
+    
+        var popup_02d0f605da13f81a436bf59c9b3af6f0 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_13bfa25eeeab1ef529ff9facd8149336 = $(`<div id="html_13bfa25eeeab1ef529ff9facd8149336" style="width: 100.0%; height: 100.0%;">IP: 78.21.98.71<br>Type: Phishing<br>Severity: Medium<br>Risk Score: 68<br>Time: 2026-02-13 12:23:56</div>`)[0];
+                popup_02d0f605da13f81a436bf59c9b3af6f0.setContent(html_13bfa25eeeab1ef529ff9facd8149336);
+            
+        
+
+        circle_marker_b6bc19849fe4c1cd44d6f66d0c2faf44.bindPopup(popup_02d0f605da13f81a436bf59c9b3af6f0)
+        ;
+
+        
+    
+    
+            tile_layer_936ab8c6a7950aa5ec333a97970c550d.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            marker_cluster_4248954a9a71f3f0720f0d4e58c471e2.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            var circle_marker_d929e87d58c3c36f5c99b49c6d05b155 = L.circleMarker(
+                [16.865445321994542, -175.06871457469916],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_4248954a9a71f3f0720f0d4e58c471e2);
+        
+    
+        var popup_1646cb06730cbb76d50e2c9ac8c11fe7 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e04c2c99a903c460aa770736abcf6f35 = $(`<div id="html_e04c2c99a903c460aa770736abcf6f35" style="width: 100.0%; height: 100.0%;">IP: 249.244.206.25<br>Type: Malware<br>Severity: Medium<br>Risk Score: 71<br>Time: 2026-02-13 12:24:02</div>`)[0];
+                popup_1646cb06730cbb76d50e2c9ac8c11fe7.setContent(html_e04c2c99a903c460aa770736abcf6f35);
+            
+        
+
+        circle_marker_d929e87d58c3c36f5c99b49c6d05b155.bindPopup(popup_1646cb06730cbb76d50e2c9ac8c11fe7)
+        ;
+
+        
+    
+    
+            tile_layer_936ab8c6a7950aa5ec333a97970c550d.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            marker_cluster_4248954a9a71f3f0720f0d4e58c471e2.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            var circle_marker_b8cedaa292d6bf40872e4fe03bce9fce = L.circleMarker(
+                [22.3193, 114.169],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_4248954a9a71f3f0720f0d4e58c471e2);
+        
+    
+        var popup_998b726917fa8e29e50e325bac6dd8fc = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c6c104a52ceec4a723faccea3586dcde = $(`<div id="html_c6c104a52ceec4a723faccea3586dcde" style="width: 100.0%; height: 100.0%;">IP: 154.83.230.71<br>Type: Ransomware<br>Severity: High<br>Risk Score: 84<br>Time: 2026-02-13 12:24:07</div>`)[0];
+                popup_998b726917fa8e29e50e325bac6dd8fc.setContent(html_c6c104a52ceec4a723faccea3586dcde);
+            
+        
+
+        circle_marker_b8cedaa292d6bf40872e4fe03bce9fce.bindPopup(popup_998b726917fa8e29e50e325bac6dd8fc)
+        ;
+
+        
+    
+    
+            tile_layer_936ab8c6a7950aa5ec333a97970c550d.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            marker_cluster_4248954a9a71f3f0720f0d4e58c471e2.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            var circle_marker_7692996695dd2c5437578a16b53582e7 = L.circleMarker(
+                [35.694, 139.754],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_4248954a9a71f3f0720f0d4e58c471e2);
+        
+    
+        var popup_dc1a4b3b4a451e60f37d5a86b855a1c9 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_fd25a3917a7c256fa05d19116aab01bf = $(`<div id="html_fd25a3917a7c256fa05d19116aab01bf" style="width: 100.0%; height: 100.0%;">IP: 133.137.56.248<br>Type: Malware<br>Severity: Medium<br>Risk Score: 52<br>Time: 2026-02-13 12:24:13</div>`)[0];
+                popup_dc1a4b3b4a451e60f37d5a86b855a1c9.setContent(html_fd25a3917a7c256fa05d19116aab01bf);
+            
+        
+
+        circle_marker_7692996695dd2c5437578a16b53582e7.bindPopup(popup_dc1a4b3b4a451e60f37d5a86b855a1c9)
+        ;
+
+        
+    
+    
+            tile_layer_936ab8c6a7950aa5ec333a97970c550d.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            marker_cluster_4248954a9a71f3f0720f0d4e58c471e2.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            var circle_marker_abb7ce8222d76247688454789c05d376 = L.circleMarker(
+                [60.1699, 24.9384],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_4248954a9a71f3f0720f0d4e58c471e2);
+        
+    
+        var popup_f066d88661d5bd93f086610383f27828 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e3fab253918868576a04acf87eb6b81c = $(`<div id="html_e3fab253918868576a04acf87eb6b81c" style="width: 100.0%; height: 100.0%;">IP: 143.51.55.92<br>Type: Malware<br>Severity: High<br>Risk Score: 99<br>Time: 2026-02-13 12:24:19</div>`)[0];
+                popup_f066d88661d5bd93f086610383f27828.setContent(html_e3fab253918868576a04acf87eb6b81c);
+            
+        
+
+        circle_marker_abb7ce8222d76247688454789c05d376.bindPopup(popup_f066d88661d5bd93f086610383f27828)
+        ;
+
+        
+    
+    
+            tile_layer_936ab8c6a7950aa5ec333a97970c550d.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            marker_cluster_4248954a9a71f3f0720f0d4e58c471e2.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            var circle_marker_4b7aff52634f8b0bf5f602fbe3a225db = L.circleMarker(
+                [38.74019261113526, -155.17212961333837],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_4248954a9a71f3f0720f0d4e58c471e2);
+        
+    
+        var popup_87e2fd175d531d504f77a8656100b583 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_1735eae4a33f9dc8afb68065de339f9b = $(`<div id="html_1735eae4a33f9dc8afb68065de339f9b" style="width: 100.0%; height: 100.0%;">IP: 240.84.26.61<br>Type: Phishing<br>Severity: Low<br>Risk Score: 15<br>Time: 2026-02-13 12:24:25</div>`)[0];
+                popup_87e2fd175d531d504f77a8656100b583.setContent(html_1735eae4a33f9dc8afb68065de339f9b);
+            
+        
+
+        circle_marker_4b7aff52634f8b0bf5f602fbe3a225db.bindPopup(popup_87e2fd175d531d504f77a8656100b583)
+        ;
+
+        
+    
+    
+            tile_layer_936ab8c6a7950aa5ec333a97970c550d.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            marker_cluster_4248954a9a71f3f0720f0d4e58c471e2.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            var circle_marker_505e1efdc9c02074dfff2fbf86865f23 = L.circleMarker(
+                [24.3255, 109.415],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_4248954a9a71f3f0720f0d4e58c471e2);
+        
+    
+        var popup_9aec76f3aa9a1fbeb76a527c435c5c50 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_9e0c65984c2736912742ef160b50eff1 = $(`<div id="html_9e0c65984c2736912742ef160b50eff1" style="width: 100.0%; height: 100.0%;">IP: 110.73.79.38<br>Type: Phishing<br>Severity: Medium<br>Risk Score: 53<br>Time: 2026-02-13 12:24:30</div>`)[0];
+                popup_9aec76f3aa9a1fbeb76a527c435c5c50.setContent(html_9e0c65984c2736912742ef160b50eff1);
+            
+        
+
+        circle_marker_505e1efdc9c02074dfff2fbf86865f23.bindPopup(popup_9aec76f3aa9a1fbeb76a527c435c5c50)
+        ;
+
+        
+    
+    
+            tile_layer_936ab8c6a7950aa5ec333a97970c550d.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            marker_cluster_4248954a9a71f3f0720f0d4e58c471e2.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            var circle_marker_671a79a3cb7cfa4a3b3c0d58ab7e7efa = L.circleMarker(
+                [56.1079, 10.1395],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_4248954a9a71f3f0720f0d4e58c471e2);
+        
+    
+        var popup_0c520259c4b63fe7774068bab7832dc3 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f89cac1516e8af81b5adc51b0ec21956 = $(`<div id="html_f89cac1516e8af81b5adc51b0ec21956" style="width: 100.0%; height: 100.0%;">IP: 87.48.222.30<br>Type: Phishing<br>Severity: Low<br>Risk Score: 12<br>Time: 2026-02-13 12:24:36</div>`)[0];
+                popup_0c520259c4b63fe7774068bab7832dc3.setContent(html_f89cac1516e8af81b5adc51b0ec21956);
+            
+        
+
+        circle_marker_671a79a3cb7cfa4a3b3c0d58ab7e7efa.bindPopup(popup_0c520259c4b63fe7774068bab7832dc3)
+        ;
+
+        
+    
+    
+            tile_layer_936ab8c6a7950aa5ec333a97970c550d.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            marker_cluster_4248954a9a71f3f0720f0d4e58c471e2.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            var circle_marker_6d81b6f7525e3cd6a89387408af2dbc6 = L.circleMarker(
+                [40.7357, -74.1724],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_4248954a9a71f3f0720f0d4e58c471e2);
+        
+    
+        var popup_fc3d382ca93708ee1585f4aa430d69c7 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_bbefcf4349b87ada4991d5b2637034e6 = $(`<div id="html_bbefcf4349b87ada4991d5b2637034e6" style="width: 100.0%; height: 100.0%;">IP: 72.118.59.166<br>Type: BruteForce<br>Severity: Medium<br>Risk Score: 68<br>Time: 2026-02-13 12:24:42</div>`)[0];
+                popup_fc3d382ca93708ee1585f4aa430d69c7.setContent(html_bbefcf4349b87ada4991d5b2637034e6);
+            
+        
+
+        circle_marker_6d81b6f7525e3cd6a89387408af2dbc6.bindPopup(popup_fc3d382ca93708ee1585f4aa430d69c7)
+        ;
+
+        
+    
+    
+            tile_layer_936ab8c6a7950aa5ec333a97970c550d.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            marker_cluster_4248954a9a71f3f0720f0d4e58c471e2.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            var circle_marker_368a49a44c3ef4ea66566b9eb36c428d = L.circleMarker(
+                [23.0242, 113.1334],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_4248954a9a71f3f0720f0d4e58c471e2);
+        
+    
+        var popup_8e6e77c158a2e06626e8f36a3bc49e89 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_67ee035a71ff38c82a7ce89f5d44733b = $(`<div id="html_67ee035a71ff38c82a7ce89f5d44733b" style="width: 100.0%; height: 100.0%;">IP: 113.69.45.206<br>Type: BruteForce<br>Severity: Low<br>Risk Score: 19<br>Time: 2026-02-13 12:24:47</div>`)[0];
+                popup_8e6e77c158a2e06626e8f36a3bc49e89.setContent(html_67ee035a71ff38c82a7ce89f5d44733b);
+            
+        
+
+        circle_marker_368a49a44c3ef4ea66566b9eb36c428d.bindPopup(popup_8e6e77c158a2e06626e8f36a3bc49e89)
+        ;
+
+        
+    
+    
+            tile_layer_936ab8c6a7950aa5ec333a97970c550d.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            marker_cluster_4248954a9a71f3f0720f0d4e58c471e2.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            var circle_marker_24aa637cb58611f8629da3a27fb55182 = L.circleMarker(
+                [42.9469, -85.6206],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_4248954a9a71f3f0720f0d4e58c471e2);
+        
+    
+        var popup_c16bd414cbc6decc9be428728272164c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_1fbcd3cc1a48b23ef2d6a7208ab7e46b = $(`<div id="html_1fbcd3cc1a48b23ef2d6a7208ab7e46b" style="width: 100.0%; height: 100.0%;">IP: 152.160.151.23<br>Type: Ransomware<br>Severity: Low<br>Risk Score: 4<br>Time: 2026-02-13 12:24:53</div>`)[0];
+                popup_c16bd414cbc6decc9be428728272164c.setContent(html_1fbcd3cc1a48b23ef2d6a7208ab7e46b);
+            
+        
+
+        circle_marker_24aa637cb58611f8629da3a27fb55182.bindPopup(popup_c16bd414cbc6decc9be428728272164c)
+        ;
+
+        
+    
+    
+            tile_layer_936ab8c6a7950aa5ec333a97970c550d.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            marker_cluster_4248954a9a71f3f0720f0d4e58c471e2.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            var circle_marker_348f2a24051856eed48e0e4963c6f51a = L.circleMarker(
+                [51.5072, -0.127586],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_4248954a9a71f3f0720f0d4e58c471e2);
+        
+    
+        var popup_a595e73ce43dada19b830c51ebe4671d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_2bdebba3b5874dfd2bfcbb05f0b6d4db = $(`<div id="html_2bdebba3b5874dfd2bfcbb05f0b6d4db" style="width: 100.0%; height: 100.0%;">IP: 48.197.130.179<br>Type: Spyware<br>Severity: Low<br>Risk Score: 7<br>Time: 2026-02-13 12:24:59</div>`)[0];
+                popup_a595e73ce43dada19b830c51ebe4671d.setContent(html_2bdebba3b5874dfd2bfcbb05f0b6d4db);
+            
+        
+
+        circle_marker_348f2a24051856eed48e0e4963c6f51a.bindPopup(popup_a595e73ce43dada19b830c51ebe4671d)
+        ;
+
+        
+    
+    
+            tile_layer_936ab8c6a7950aa5ec333a97970c550d.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            marker_cluster_4248954a9a71f3f0720f0d4e58c471e2.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            var circle_marker_42da676c3d03bd9f5886f62f342084ce = L.circleMarker(
+                [-31.3999, -64.5143],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_4248954a9a71f3f0720f0d4e58c471e2);
+        
+    
+        var popup_1c8618773eac4ecb766c5f839acd2570 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b8a11da7772638569c459a296783974f = $(`<div id="html_b8a11da7772638569c459a296783974f" style="width: 100.0%; height: 100.0%;">IP: 181.98.129.9<br>Type: Ransomware<br>Severity: High<br>Risk Score: 100<br>Time: 2026-02-13 12:25:05</div>`)[0];
+                popup_1c8618773eac4ecb766c5f839acd2570.setContent(html_b8a11da7772638569c459a296783974f);
+            
+        
+
+        circle_marker_42da676c3d03bd9f5886f62f342084ce.bindPopup(popup_1c8618773eac4ecb766c5f839acd2570)
+        ;
+
+        
+    
+    
+            tile_layer_936ab8c6a7950aa5ec333a97970c550d.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            marker_cluster_4248954a9a71f3f0720f0d4e58c471e2.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            var circle_marker_1488ce82b27e21bcb4e0fe0131378f14 = L.circleMarker(
+                [35.0452, -90.073],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_4248954a9a71f3f0720f0d4e58c471e2);
+        
+    
+        var popup_3707290a8f755029adabd1a073d36132 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_2fdcd50ffdb5534cdfccfcca473151d7 = $(`<div id="html_2fdcd50ffdb5534cdfccfcca473151d7" style="width: 100.0%; height: 100.0%;">IP: 216.156.99.255<br>Type: Ransomware<br>Severity: Low<br>Risk Score: 27<br>Time: 2026-02-13 12:25:10</div>`)[0];
+                popup_3707290a8f755029adabd1a073d36132.setContent(html_2fdcd50ffdb5534cdfccfcca473151d7);
+            
+        
+
+        circle_marker_1488ce82b27e21bcb4e0fe0131378f14.bindPopup(popup_3707290a8f755029adabd1a073d36132)
+        ;
+
+        
+    
+    
+            tile_layer_936ab8c6a7950aa5ec333a97970c550d.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            marker_cluster_4248954a9a71f3f0720f0d4e58c471e2.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            var circle_marker_247d14ddf5fafa43d379fb1a63ed1aa3 = L.circleMarker(
+                [39.9819, -82.9048],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_4248954a9a71f3f0720f0d4e58c471e2);
+        
+    
+        var popup_e13e8872dd275e234d765b33ec0bba5a = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_0a4579fe98823f30b8c259a70555ef3b = $(`<div id="html_0a4579fe98823f30b8c259a70555ef3b" style="width: 100.0%; height: 100.0%;">IP: 137.235.229.28<br>Type: Phishing<br>Severity: High<br>Risk Score: 83<br>Time: 2026-02-13 12:25:16</div>`)[0];
+                popup_e13e8872dd275e234d765b33ec0bba5a.setContent(html_0a4579fe98823f30b8c259a70555ef3b);
+            
+        
+
+        circle_marker_247d14ddf5fafa43d379fb1a63ed1aa3.bindPopup(popup_e13e8872dd275e234d765b33ec0bba5a)
+        ;
+
+        
+    
+    
+            tile_layer_936ab8c6a7950aa5ec333a97970c550d.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            marker_cluster_4248954a9a71f3f0720f0d4e58c471e2.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            var circle_marker_6c79859ccf831382fcbf58a7e7b97c3d = L.circleMarker(
+                [65.64628581511072, 133.33651978330516],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_4248954a9a71f3f0720f0d4e58c471e2);
+        
+    
+        var popup_f2435ba4450f1669b3aa938887aba93d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a017cd5b79a7e14e10248bf88518abd0 = $(`<div id="html_a017cd5b79a7e14e10248bf88518abd0" style="width: 100.0%; height: 100.0%;">IP: 239.251.37.42<br>Type: Phishing<br>Severity: High<br>Risk Score: 97<br>Time: 2026-02-13 12:25:22</div>`)[0];
+                popup_f2435ba4450f1669b3aa938887aba93d.setContent(html_a017cd5b79a7e14e10248bf88518abd0);
+            
+        
+
+        circle_marker_6c79859ccf831382fcbf58a7e7b97c3d.bindPopup(popup_f2435ba4450f1669b3aa938887aba93d)
+        ;
+
+        
+    
+    
+            tile_layer_936ab8c6a7950aa5ec333a97970c550d.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            marker_cluster_4248954a9a71f3f0720f0d4e58c471e2.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            var circle_marker_63e1cafd4dbd0da9bd255d58c366d5b7 = L.circleMarker(
+                [59.7625, 10.8277],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_4248954a9a71f3f0720f0d4e58c471e2);
+        
+    
+        var popup_5bc0b9dbbefc84be2b6f95fde4eae3ba = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_8237b304a14ba2eef61d402dbd52b7fd = $(`<div id="html_8237b304a14ba2eef61d402dbd52b7fd" style="width: 100.0%; height: 100.0%;">IP: 148.83.197.14<br>Type: Ransomware<br>Severity: Medium<br>Risk Score: 79<br>Time: 2026-02-13 12:25:28</div>`)[0];
+                popup_5bc0b9dbbefc84be2b6f95fde4eae3ba.setContent(html_8237b304a14ba2eef61d402dbd52b7fd);
+            
+        
+
+        circle_marker_63e1cafd4dbd0da9bd255d58c366d5b7.bindPopup(popup_5bc0b9dbbefc84be2b6f95fde4eae3ba)
+        ;
+
+        
+    
+    
+            tile_layer_936ab8c6a7950aa5ec333a97970c550d.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            marker_cluster_4248954a9a71f3f0720f0d4e58c471e2.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            var circle_marker_7e6cd6ec9f8ff875afa085c41841b49f = L.circleMarker(
+                [33.1991, -79.9807],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_4248954a9a71f3f0720f0d4e58c471e2);
+        
+    
+        var popup_ef79d2f909b5716228d0a1a9c14f6663 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f675e90158aa1f7171152435fb4cbd47 = $(`<div id="html_f675e90158aa1f7171152435fb4cbd47" style="width: 100.0%; height: 100.0%;">IP: 170.32.218.241<br>Type: Ransomware<br>Severity: Medium<br>Risk Score: 62<br>Time: 2026-02-13 12:25:33</div>`)[0];
+                popup_ef79d2f909b5716228d0a1a9c14f6663.setContent(html_f675e90158aa1f7171152435fb4cbd47);
+            
+        
+
+        circle_marker_7e6cd6ec9f8ff875afa085c41841b49f.bindPopup(popup_ef79d2f909b5716228d0a1a9c14f6663)
+        ;
+
+        
+    
+    
+            tile_layer_936ab8c6a7950aa5ec333a97970c550d.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            marker_cluster_4248954a9a71f3f0720f0d4e58c471e2.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            var circle_marker_15083c599be50207bedaf20ca1b067fa = L.circleMarker(
+                [37.3794, -122.01],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_4248954a9a71f3f0720f0d4e58c471e2);
+        
+    
+        var popup_30f6b09fd3576a7fdc23f02b09caa258 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_14a3ee727d58f69f541a2281dfeecf35 = $(`<div id="html_14a3ee727d58f69f541a2281dfeecf35" style="width: 100.0%; height: 100.0%;">IP: 216.34.134.102<br>Type: BruteForce<br>Severity: Medium<br>Risk Score: 62<br>Time: 2026-02-13 12:25:39</div>`)[0];
+                popup_30f6b09fd3576a7fdc23f02b09caa258.setContent(html_14a3ee727d58f69f541a2281dfeecf35);
+            
+        
+
+        circle_marker_15083c599be50207bedaf20ca1b067fa.bindPopup(popup_30f6b09fd3576a7fdc23f02b09caa258)
+        ;
+
+        
+    
+    
+            tile_layer_936ab8c6a7950aa5ec333a97970c550d.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            marker_cluster_4248954a9a71f3f0720f0d4e58c471e2.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            var circle_marker_6f1fb131a74f8014920673faeb6d7bc6 = L.circleMarker(
+                [34.0515, -118.2707],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_4248954a9a71f3f0720f0d4e58c471e2);
+        
+    
+        var popup_eb85d673fdcd6b28c438b168fc42f267 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_70514672e54391f798b0e719979ee686 = $(`<div id="html_70514672e54391f798b0e719979ee686" style="width: 100.0%; height: 100.0%;">IP: 216.24.191.180<br>Type: Ransomware<br>Severity: Medium<br>Risk Score: 69<br>Time: 2026-02-13 12:25:45</div>`)[0];
+                popup_eb85d673fdcd6b28c438b168fc42f267.setContent(html_70514672e54391f798b0e719979ee686);
+            
+        
+
+        circle_marker_6f1fb131a74f8014920673faeb6d7bc6.bindPopup(popup_eb85d673fdcd6b28c438b168fc42f267)
+        ;
+
+        
+    
+    
+            tile_layer_936ab8c6a7950aa5ec333a97970c550d.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            marker_cluster_4248954a9a71f3f0720f0d4e58c471e2.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            var circle_marker_fceae25958844cedd6f293afc6fcc53e = L.circleMarker(
+                [0.7764799998504373, -157.44903092180513],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_4248954a9a71f3f0720f0d4e58c471e2);
+        
+    
+        var popup_db76a3ebaa8cc65c2fc9a1bba5c1f3f8 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_8e326dc4b596425a006bda204973d832 = $(`<div id="html_8e326dc4b596425a006bda204973d832" style="width: 100.0%; height: 100.0%;">IP: 234.189.50.16<br>Type: Phishing<br>Severity: Medium<br>Risk Score: 65<br>Time: 2026-02-13 12:25:50</div>`)[0];
+                popup_db76a3ebaa8cc65c2fc9a1bba5c1f3f8.setContent(html_8e326dc4b596425a006bda204973d832);
+            
+        
+
+        circle_marker_fceae25958844cedd6f293afc6fcc53e.bindPopup(popup_db76a3ebaa8cc65c2fc9a1bba5c1f3f8)
+        ;
+
+        
+    
+    
+            tile_layer_936ab8c6a7950aa5ec333a97970c550d.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            marker_cluster_4248954a9a71f3f0720f0d4e58c471e2.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            var circle_marker_81314a97cb8d3d2af97d3b920fdea554 = L.circleMarker(
+                [48.1823, 11.5969],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_4248954a9a71f3f0720f0d4e58c471e2);
+        
+    
+        var popup_4694b3c963a11c02a0da09e5f47dbbd5 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_6990b39deebcecddbd04faeb8201209e = $(`<div id="html_6990b39deebcecddbd04faeb8201209e" style="width: 100.0%; height: 100.0%;">IP: 51.157.15.26<br>Type: BruteForce<br>Severity: High<br>Risk Score: 94<br>Time: 2026-02-13 12:25:56</div>`)[0];
+                popup_4694b3c963a11c02a0da09e5f47dbbd5.setContent(html_6990b39deebcecddbd04faeb8201209e);
+            
+        
+
+        circle_marker_81314a97cb8d3d2af97d3b920fdea554.bindPopup(popup_4694b3c963a11c02a0da09e5f47dbbd5)
+        ;
+
+        
+    
+    
+            tile_layer_936ab8c6a7950aa5ec333a97970c550d.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            marker_cluster_4248954a9a71f3f0720f0d4e58c471e2.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            var circle_marker_89ca1e98d8cf45923ced3c23770a6ab8 = L.circleMarker(
+                [30.6667, 104.0667],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_4248954a9a71f3f0720f0d4e58c471e2);
+        
+    
+        var popup_b3cbd41eaf9837aa270c8173ab7003bf = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b36a7b3b86b8fa5fb83ddc9243bba7ca = $(`<div id="html_b36a7b3b86b8fa5fb83ddc9243bba7ca" style="width: 100.0%; height: 100.0%;">IP: 222.209.61.150<br>Type: Malware<br>Severity: Low<br>Risk Score: 2<br>Time: 2026-02-13 12:26:02</div>`)[0];
+                popup_b3cbd41eaf9837aa270c8173ab7003bf.setContent(html_b36a7b3b86b8fa5fb83ddc9243bba7ca);
+            
+        
+
+        circle_marker_89ca1e98d8cf45923ced3c23770a6ab8.bindPopup(popup_b3cbd41eaf9837aa270c8173ab7003bf)
+        ;
+
+        
+    
+    
+            tile_layer_936ab8c6a7950aa5ec333a97970c550d.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            marker_cluster_4248954a9a71f3f0720f0d4e58c471e2.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            var circle_marker_91eb28114259c20be6cdc10974b34ae6 = L.circleMarker(
+                [-15.7798, -47.9331],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_4248954a9a71f3f0720f0d4e58c471e2);
+        
+    
+        var popup_25f2fbcf1a1b90c166c9316abfe667ce = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_9b3428c06800e0e6566c27bbff57232d = $(`<div id="html_9b3428c06800e0e6566c27bbff57232d" style="width: 100.0%; height: 100.0%;">IP: 138.117.133.77<br>Type: Spyware<br>Severity: High<br>Risk Score: 88<br>Time: 2026-02-13 12:26:08</div>`)[0];
+                popup_25f2fbcf1a1b90c166c9316abfe667ce.setContent(html_9b3428c06800e0e6566c27bbff57232d);
+            
+        
+
+        circle_marker_91eb28114259c20be6cdc10974b34ae6.bindPopup(popup_25f2fbcf1a1b90c166c9316abfe667ce)
+        ;
+
+        
+    
+    
+            tile_layer_936ab8c6a7950aa5ec333a97970c550d.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            marker_cluster_4248954a9a71f3f0720f0d4e58c471e2.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            var circle_marker_9257b0bc0bc42266a288a24b197ae007 = L.circleMarker(
+                [38.9072, -77.0369],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_4248954a9a71f3f0720f0d4e58c471e2);
+        
+    
+        var popup_1f79506c29505333e25bc8dedb3a8f67 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c1ceed6b026269e3231aa8adde6626e6 = $(`<div id="html_c1ceed6b026269e3231aa8adde6626e6" style="width: 100.0%; height: 100.0%;">IP: 212.167.46.210<br>Type: BruteForce<br>Severity: Medium<br>Risk Score: 53<br>Time: 2026-02-13 12:26:14</div>`)[0];
+                popup_1f79506c29505333e25bc8dedb3a8f67.setContent(html_c1ceed6b026269e3231aa8adde6626e6);
+            
+        
+
+        circle_marker_9257b0bc0bc42266a288a24b197ae007.bindPopup(popup_1f79506c29505333e25bc8dedb3a8f67)
+        ;
+
+        
+    
+    
+            tile_layer_936ab8c6a7950aa5ec333a97970c550d.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            marker_cluster_4248954a9a71f3f0720f0d4e58c471e2.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            var circle_marker_65d06507eb74bca317c68abd0acbdae6 = L.circleMarker(
+                [25.053, 121.5259],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_4248954a9a71f3f0720f0d4e58c471e2);
+        
+    
+        var popup_6592ba568da41af7beb981c721e83ce9 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_430524e19d282f0194277caa8c03f3f9 = $(`<div id="html_430524e19d282f0194277caa8c03f3f9" style="width: 100.0%; height: 100.0%;">IP: 61.222.178.38<br>Type: BruteForce<br>Severity: Medium<br>Risk Score: 71<br>Time: 2026-02-13 12:26:19</div>`)[0];
+                popup_6592ba568da41af7beb981c721e83ce9.setContent(html_430524e19d282f0194277caa8c03f3f9);
+            
+        
+
+        circle_marker_65d06507eb74bca317c68abd0acbdae6.bindPopup(popup_6592ba568da41af7beb981c721e83ce9)
+        ;
+
+        
+    
+    
+            tile_layer_936ab8c6a7950aa5ec333a97970c550d.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            marker_cluster_4248954a9a71f3f0720f0d4e58c471e2.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            var circle_marker_9916fef3e6d3186b45913efcf57ef9d2 = L.circleMarker(
+                [51.5072, -0.127586],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_4248954a9a71f3f0720f0d4e58c471e2);
+        
+    
+        var popup_7a44b857ca64adb4f240a95ce9ac487a = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_3802ab5b9978d9abbefc46cad99a8881 = $(`<div id="html_3802ab5b9978d9abbefc46cad99a8881" style="width: 100.0%; height: 100.0%;">IP: 192.122.128.65<br>Type: Spyware<br>Severity: Medium<br>Risk Score: 61<br>Time: 2026-02-13 12:26:25</div>`)[0];
+                popup_7a44b857ca64adb4f240a95ce9ac487a.setContent(html_3802ab5b9978d9abbefc46cad99a8881);
+            
+        
+
+        circle_marker_9916fef3e6d3186b45913efcf57ef9d2.bindPopup(popup_7a44b857ca64adb4f240a95ce9ac487a)
+        ;
+
+        
+    
+    
+            tile_layer_936ab8c6a7950aa5ec333a97970c550d.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            marker_cluster_4248954a9a71f3f0720f0d4e58c471e2.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            var circle_marker_49ddd1d0021d5b48b1054dfbc5bba0b7 = L.circleMarker(
+                [39.9999, 116.315],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_4248954a9a71f3f0720f0d4e58c471e2);
+        
+    
+        var popup_aea20e8300888797e322a83baac75771 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_15b44369cdea8f19e3e13587a354806e = $(`<div id="html_15b44369cdea8f19e3e13587a354806e" style="width: 100.0%; height: 100.0%;">IP: 43.6.25.7<br>Type: Ransomware<br>Severity: Medium<br>Risk Score: 63<br>Time: 2026-02-13 12:26:31</div>`)[0];
+                popup_aea20e8300888797e322a83baac75771.setContent(html_15b44369cdea8f19e3e13587a354806e);
+            
+        
+
+        circle_marker_49ddd1d0021d5b48b1054dfbc5bba0b7.bindPopup(popup_aea20e8300888797e322a83baac75771)
+        ;
+
+        
+    
+    
+            tile_layer_936ab8c6a7950aa5ec333a97970c550d.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            marker_cluster_4248954a9a71f3f0720f0d4e58c471e2.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            var circle_marker_b9f85141776c44d5305f07455dd8e6e1 = L.circleMarker(
+                [36.6683, 117.021],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_4248954a9a71f3f0720f0d4e58c471e2);
+        
+    
+        var popup_e7d3933e00d32cfc624323ecfd7fc6e7 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_fb33ca6530b7a24cfae1f6f4257d52af = $(`<div id="html_fb33ca6530b7a24cfae1f6f4257d52af" style="width: 100.0%; height: 100.0%;">IP: 150.139.6.232<br>Type: Ransomware<br>Severity: Low<br>Risk Score: 14<br>Time: 2026-02-13 12:26:37</div>`)[0];
+                popup_e7d3933e00d32cfc624323ecfd7fc6e7.setContent(html_fb33ca6530b7a24cfae1f6f4257d52af);
+            
+        
+
+        circle_marker_b9f85141776c44d5305f07455dd8e6e1.bindPopup(popup_e7d3933e00d32cfc624323ecfd7fc6e7)
+        ;
+
+        
+    
+    
+            tile_layer_936ab8c6a7950aa5ec333a97970c550d.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            marker_cluster_4248954a9a71f3f0720f0d4e58c471e2.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            var circle_marker_36aded30078d95bb57af3d1d2c81a8b3 = L.circleMarker(
+                [41.6868, -72.7248],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_4248954a9a71f3f0720f0d4e58c471e2);
+        
+    
+        var popup_e494a5f835b95f559bce67623d9924a7 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_84db7c6c81326ffcd40e8808e093d98c = $(`<div id="html_84db7c6c81326ffcd40e8808e093d98c" style="width: 100.0%; height: 100.0%;">IP: 98.182.81.149<br>Type: Phishing<br>Severity: Medium<br>Risk Score: 55<br>Time: 2026-02-13 12:26:43</div>`)[0];
+                popup_e494a5f835b95f559bce67623d9924a7.setContent(html_84db7c6c81326ffcd40e8808e093d98c);
+            
+        
+
+        circle_marker_36aded30078d95bb57af3d1d2c81a8b3.bindPopup(popup_e494a5f835b95f559bce67623d9924a7)
+        ;
+
+        
+    
+    
+            tile_layer_936ab8c6a7950aa5ec333a97970c550d.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            marker_cluster_4248954a9a71f3f0720f0d4e58c471e2.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            var circle_marker_e95f3dc352ca33bde732af7dbc69d712 = L.circleMarker(
+                [-24.871321216072914, 149.27050996635643],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_4248954a9a71f3f0720f0d4e58c471e2);
+        
+    
+        var popup_8f1527732dbfa487c085a45b858c3e8f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_31147ed4ab172fbdfb19dd6d104b9c3d = $(`<div id="html_31147ed4ab172fbdfb19dd6d104b9c3d" style="width: 100.0%; height: 100.0%;">IP: 250.166.15.3<br>Type: Phishing<br>Severity: Low<br>Risk Score: 37<br>Time: 2026-02-13 12:26:48</div>`)[0];
+                popup_8f1527732dbfa487c085a45b858c3e8f.setContent(html_31147ed4ab172fbdfb19dd6d104b9c3d);
+            
+        
+
+        circle_marker_e95f3dc352ca33bde732af7dbc69d712.bindPopup(popup_8f1527732dbfa487c085a45b858c3e8f)
+        ;
+
+        
+    
+    
+            tile_layer_936ab8c6a7950aa5ec333a97970c550d.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            marker_cluster_4248954a9a71f3f0720f0d4e58c471e2.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            var circle_marker_fb81c297046e6fe9aa862e1560b49bd3 = L.circleMarker(
+                [28.1142, 112.983],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_4248954a9a71f3f0720f0d4e58c471e2);
+        
+    
+        var popup_7b265ac648763a88060a5cccdb966e39 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_86f37a34119c891fefcadc94f6e1ceb3 = $(`<div id="html_86f37a34119c891fefcadc94f6e1ceb3" style="width: 100.0%; height: 100.0%;">IP: 175.7.31.229<br>Type: BruteForce<br>Severity: Low<br>Risk Score: 19<br>Time: 2026-02-13 12:26:54</div>`)[0];
+                popup_7b265ac648763a88060a5cccdb966e39.setContent(html_86f37a34119c891fefcadc94f6e1ceb3);
+            
+        
+
+        circle_marker_fb81c297046e6fe9aa862e1560b49bd3.bindPopup(popup_7b265ac648763a88060a5cccdb966e39)
+        ;
+
+        
+    
+    
+            tile_layer_936ab8c6a7950aa5ec333a97970c550d.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            marker_cluster_4248954a9a71f3f0720f0d4e58c471e2.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            var circle_marker_ec06efaab528765ee2da72927faa891c = L.circleMarker(
+                [-6.2114, 106.8446],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_4248954a9a71f3f0720f0d4e58c471e2);
+        
+    
+        var popup_64dae6e1d4dcb052f7be598af5c2216e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f93068221ee8013fad6f181b13059e9c = $(`<div id="html_f93068221ee8013fad6f181b13059e9c" style="width: 100.0%; height: 100.0%;">IP: 118.137.12.180<br>Type: Spyware<br>Severity: Medium<br>Risk Score: 64<br>Time: 2026-02-13 12:27:00</div>`)[0];
+                popup_64dae6e1d4dcb052f7be598af5c2216e.setContent(html_f93068221ee8013fad6f181b13059e9c);
+            
+        
+
+        circle_marker_ec06efaab528765ee2da72927faa891c.bindPopup(popup_64dae6e1d4dcb052f7be598af5c2216e)
+        ;
+
+        
+    
+    
+            tile_layer_936ab8c6a7950aa5ec333a97970c550d.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            marker_cluster_4248954a9a71f3f0720f0d4e58c471e2.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            var circle_marker_ee257893bdf454b9c3b2375f389d8288 = L.circleMarker(
+                [36.8166, 10.3084],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_4248954a9a71f3f0720f0d4e58c471e2);
+        
+    
+        var popup_1e3dd0fe70a4f77bd8a09155caa4196e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_89914b5d2577c8ab0617fd328d14b1e1 = $(`<div id="html_89914b5d2577c8ab0617fd328d14b1e1" style="width: 100.0%; height: 100.0%;">IP: 102.168.118.240<br>Type: Ransomware<br>Severity: Low<br>Risk Score: 16<br>Time: 2026-02-13 12:27:06</div>`)[0];
+                popup_1e3dd0fe70a4f77bd8a09155caa4196e.setContent(html_89914b5d2577c8ab0617fd328d14b1e1);
+            
+        
+
+        circle_marker_ee257893bdf454b9c3b2375f389d8288.bindPopup(popup_1e3dd0fe70a4f77bd8a09155caa4196e)
+        ;
+
+        
+    
+    
+            tile_layer_936ab8c6a7950aa5ec333a97970c550d.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            marker_cluster_4248954a9a71f3f0720f0d4e58c471e2.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            var circle_marker_d6b50230f5db823082a741b45b1e8fd8 = L.circleMarker(
+                [48.8373, 2.35823],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_4248954a9a71f3f0720f0d4e58c471e2);
+        
+    
+        var popup_16d4d3fe39a646bb4351c6b309e54d61 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_630f40c644d0050c1e01adf2b71327b4 = $(`<div id="html_630f40c644d0050c1e01adf2b71327b4" style="width: 100.0%; height: 100.0%;">IP: 78.241.130.181<br>Type: Malware<br>Severity: Medium<br>Risk Score: 51<br>Time: 2026-02-13 12:27:12</div>`)[0];
+                popup_16d4d3fe39a646bb4351c6b309e54d61.setContent(html_630f40c644d0050c1e01adf2b71327b4);
+            
+        
+
+        circle_marker_d6b50230f5db823082a741b45b1e8fd8.bindPopup(popup_16d4d3fe39a646bb4351c6b309e54d61)
+        ;
+
+        
+    
+    
+            tile_layer_936ab8c6a7950aa5ec333a97970c550d.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            marker_cluster_4248954a9a71f3f0720f0d4e58c471e2.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            var circle_marker_feb337e6fabcb9d7a698f5a9ef13c8f8 = L.circleMarker(
+                [49.8651, 8.62552],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_4248954a9a71f3f0720f0d4e58c471e2);
+        
+    
+        var popup_6641d02a83880a9ef74fa4696e180b64 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_2894eccf6ea87456184a9de251bc0b9c = $(`<div id="html_2894eccf6ea87456184a9de251bc0b9c" style="width: 100.0%; height: 100.0%;">IP: 80.157.248.68<br>Type: Ransomware<br>Severity: High<br>Risk Score: 91<br>Time: 2026-02-13 12:27:17</div>`)[0];
+                popup_6641d02a83880a9ef74fa4696e180b64.setContent(html_2894eccf6ea87456184a9de251bc0b9c);
+            
+        
+
+        circle_marker_feb337e6fabcb9d7a698f5a9ef13c8f8.bindPopup(popup_6641d02a83880a9ef74fa4696e180b64)
+        ;
+
+        
+    
+    
+            tile_layer_936ab8c6a7950aa5ec333a97970c550d.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            marker_cluster_4248954a9a71f3f0720f0d4e58c471e2.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            var circle_marker_bf8dbb2e8331ffc18ab43cbc1bb0fe30 = L.circleMarker(
+                [55.7056, 12.5683],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_4248954a9a71f3f0720f0d4e58c471e2);
+        
+    
+        var popup_37bd0afa24470f4515176c7853dcddae = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_04c8e65b3fc257e21b74e95a6a3742f0 = $(`<div id="html_04c8e65b3fc257e21b74e95a6a3742f0" style="width: 100.0%; height: 100.0%;">IP: 88.212.72.120<br>Type: Malware<br>Severity: Medium<br>Risk Score: 65<br>Time: 2026-02-13 12:27:23</div>`)[0];
+                popup_37bd0afa24470f4515176c7853dcddae.setContent(html_04c8e65b3fc257e21b74e95a6a3742f0);
+            
+        
+
+        circle_marker_bf8dbb2e8331ffc18ab43cbc1bb0fe30.bindPopup(popup_37bd0afa24470f4515176c7853dcddae)
+        ;
+
+        
+    
+    
+            tile_layer_936ab8c6a7950aa5ec333a97970c550d.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            marker_cluster_4248954a9a71f3f0720f0d4e58c471e2.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            var circle_marker_67f7d05adb3e8614160a121b481b3161 = L.circleMarker(
+                [-23.5475, -46.6361],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_4248954a9a71f3f0720f0d4e58c471e2);
+        
+    
+        var popup_b97e67507fec73a0dceb898544c0d5eb = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_827a6f3fb60b9c79ca415d2816ddec1c = $(`<div id="html_827a6f3fb60b9c79ca415d2816ddec1c" style="width: 100.0%; height: 100.0%;">IP: 191.180.196.153<br>Type: Malware<br>Severity: Low<br>Risk Score: 8<br>Time: 2026-02-13 12:27:29</div>`)[0];
+                popup_b97e67507fec73a0dceb898544c0d5eb.setContent(html_827a6f3fb60b9c79ca415d2816ddec1c);
+            
+        
+
+        circle_marker_67f7d05adb3e8614160a121b481b3161.bindPopup(popup_b97e67507fec73a0dceb898544c0d5eb)
+        ;
+
+        
+    
+    
+            tile_layer_936ab8c6a7950aa5ec333a97970c550d.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            marker_cluster_4248954a9a71f3f0720f0d4e58c471e2.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            var circle_marker_9a3869c41c4381e8144c75c556242f13 = L.circleMarker(
+                [45.5075, -73.5887],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_4248954a9a71f3f0720f0d4e58c471e2);
+        
+    
+        var popup_28256f90e5e4243842aef15cc04ef09e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f0b634441ef9547b3c35e3e53ba81c40 = $(`<div id="html_f0b634441ef9547b3c35e3e53ba81c40" style="width: 100.0%; height: 100.0%;">IP: 149.56.38.222<br>Type: BruteForce<br>Severity: High<br>Risk Score: 83<br>Time: 2026-02-13 12:27:35</div>`)[0];
+                popup_28256f90e5e4243842aef15cc04ef09e.setContent(html_f0b634441ef9547b3c35e3e53ba81c40);
+            
+        
+
+        circle_marker_9a3869c41c4381e8144c75c556242f13.bindPopup(popup_28256f90e5e4243842aef15cc04ef09e)
+        ;
+
+        
+    
+    
+            tile_layer_936ab8c6a7950aa5ec333a97970c550d.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            marker_cluster_4248954a9a71f3f0720f0d4e58c471e2.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            var circle_marker_cfa33dcea05054810cf4eb0e48f6b8d8 = L.circleMarker(
+                [15.5173, 73.7612],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_4248954a9a71f3f0720f0d4e58c471e2);
+        
+    
+        var popup_96167bc03d2df3721cb9f71b0c5f6562 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_234c6611e1c8d5fcc0cb7a3dace9ec4e = $(`<div id="html_234c6611e1c8d5fcc0cb7a3dace9ec4e" style="width: 100.0%; height: 100.0%;">IP: 103.216.234.230<br>Type: Spyware<br>Severity: Low<br>Risk Score: 11<br>Time: 2026-02-13 12:27:41</div>`)[0];
+                popup_96167bc03d2df3721cb9f71b0c5f6562.setContent(html_234c6611e1c8d5fcc0cb7a3dace9ec4e);
+            
+        
+
+        circle_marker_cfa33dcea05054810cf4eb0e48f6b8d8.bindPopup(popup_96167bc03d2df3721cb9f71b0c5f6562)
+        ;
+
+        
+    
+    
+            tile_layer_936ab8c6a7950aa5ec333a97970c550d.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            marker_cluster_4248954a9a71f3f0720f0d4e58c471e2.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            var circle_marker_f4dbb44a86c8c3fe30f4cdf0a6056dc8 = L.circleMarker(
+                [41.37944189276136, 165.84263239425184],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_4248954a9a71f3f0720f0d4e58c471e2);
+        
+    
+        var popup_6b441cdcec1d206fbdcbac29b6d9219e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b0adcb5e8da2c527ab600f1b4682e20d = $(`<div id="html_b0adcb5e8da2c527ab600f1b4682e20d" style="width: 100.0%; height: 100.0%;">IP: 228.205.150.181<br>Type: Malware<br>Severity: Medium<br>Risk Score: 78<br>Time: 2026-02-13 12:27:47</div>`)[0];
+                popup_6b441cdcec1d206fbdcbac29b6d9219e.setContent(html_b0adcb5e8da2c527ab600f1b4682e20d);
+            
+        
+
+        circle_marker_f4dbb44a86c8c3fe30f4cdf0a6056dc8.bindPopup(popup_6b441cdcec1d206fbdcbac29b6d9219e)
+        ;
+
+        
+    
+    
+            tile_layer_936ab8c6a7950aa5ec333a97970c550d.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            marker_cluster_4248954a9a71f3f0720f0d4e58c471e2.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            var circle_marker_bf4feb626a5ff8e2b7df81ff4b4e7a4e = L.circleMarker(
+                [51.8521, 4.5326],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_4248954a9a71f3f0720f0d4e58c471e2);
+        
+    
+        var popup_413195f941244041ac278550c57942d1 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_359619c6258b1c9933335cf5cfdda81b = $(`<div id="html_359619c6258b1c9933335cf5cfdda81b" style="width: 100.0%; height: 100.0%;">IP: 37.74.96.206<br>Type: Ransomware<br>Severity: Low<br>Risk Score: 16<br>Time: 2026-02-13 12:27:53</div>`)[0];
+                popup_413195f941244041ac278550c57942d1.setContent(html_359619c6258b1c9933335cf5cfdda81b);
+            
+        
+
+        circle_marker_bf4feb626a5ff8e2b7df81ff4b4e7a4e.bindPopup(popup_413195f941244041ac278550c57942d1)
+        ;
+
+        
+    
+    
+            tile_layer_936ab8c6a7950aa5ec333a97970c550d.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            marker_cluster_4248954a9a71f3f0720f0d4e58c471e2.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            var circle_marker_7c7801f74ac2a427692623add9561e5f = L.circleMarker(
+                [39.7709, -86.1585],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_4248954a9a71f3f0720f0d4e58c471e2);
+        
+    
+        var popup_2ed06390d3b988f957279c2c26cff59a = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_1ae128b2d8c0d49149ee3dcece9c485c = $(`<div id="html_1ae128b2d8c0d49149ee3dcece9c485c" style="width: 100.0%; height: 100.0%;">IP: 206.140.130.188<br>Type: Spyware<br>Severity: Medium<br>Risk Score: 75<br>Time: 2026-02-13 12:27:59</div>`)[0];
+                popup_2ed06390d3b988f957279c2c26cff59a.setContent(html_1ae128b2d8c0d49149ee3dcece9c485c);
+            
+        
+
+        circle_marker_7c7801f74ac2a427692623add9561e5f.bindPopup(popup_2ed06390d3b988f957279c2c26cff59a)
+        ;
+
+        
+    
+    
+            tile_layer_936ab8c6a7950aa5ec333a97970c550d.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            marker_cluster_4248954a9a71f3f0720f0d4e58c471e2.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            var circle_marker_abdc160ea3e2e6a6e0d3ee9312af5175 = L.circleMarker(
+                [37.4316, -78.6569],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_4248954a9a71f3f0720f0d4e58c471e2);
+        
+    
+        var popup_3a0ff798978da276b3834bdddbff7355 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e5cb9b2be88982545550f07857590c36 = $(`<div id="html_e5cb9b2be88982545550f07857590c36" style="width: 100.0%; height: 100.0%;">IP: 43.113.96.140<br>Type: Ransomware<br>Severity: Low<br>Risk Score: 35<br>Time: 2026-02-13 12:28:05</div>`)[0];
+                popup_3a0ff798978da276b3834bdddbff7355.setContent(html_e5cb9b2be88982545550f07857590c36);
+            
+        
+
+        circle_marker_abdc160ea3e2e6a6e0d3ee9312af5175.bindPopup(popup_3a0ff798978da276b3834bdddbff7355)
+        ;
+
+        
+    
+    
+            tile_layer_936ab8c6a7950aa5ec333a97970c550d.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            marker_cluster_4248954a9a71f3f0720f0d4e58c471e2.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            var circle_marker_489ba8298ae607c335712cde31b2ad31 = L.circleMarker(
+                [60.7232, 77.596],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_4248954a9a71f3f0720f0d4e58c471e2);
+        
+    
+        var popup_daf6a4c92cf46a891f07432f4b660018 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c068f13919ea43d892dceb10833968a4 = $(`<div id="html_c068f13919ea43d892dceb10833968a4" style="width: 100.0%; height: 100.0%;">IP: 37.143.98.208<br>Type: Malware<br>Severity: Medium<br>Risk Score: 57<br>Time: 2026-02-13 12:28:11</div>`)[0];
+                popup_daf6a4c92cf46a891f07432f4b660018.setContent(html_c068f13919ea43d892dceb10833968a4);
+            
+        
+
+        circle_marker_489ba8298ae607c335712cde31b2ad31.bindPopup(popup_daf6a4c92cf46a891f07432f4b660018)
+        ;
+
+        
+    
+    
+            tile_layer_936ab8c6a7950aa5ec333a97970c550d.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            marker_cluster_4248954a9a71f3f0720f0d4e58c471e2.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            var circle_marker_d65930b41be0c791cd79d6a32fa5f812 = L.circleMarker(
+                [40.7128, -74.006],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_4248954a9a71f3f0720f0d4e58c471e2);
+        
+    
+        var popup_e6d56eedb528b153babec67a4210755f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_574aed758b35c372d5e9ebf5810cbe5a = $(`<div id="html_574aed758b35c372d5e9ebf5810cbe5a" style="width: 100.0%; height: 100.0%;">IP: 107.105.146.41<br>Type: Phishing<br>Severity: Low<br>Risk Score: 33<br>Time: 2026-02-13 12:28:16</div>`)[0];
+                popup_e6d56eedb528b153babec67a4210755f.setContent(html_574aed758b35c372d5e9ebf5810cbe5a);
+            
+        
+
+        circle_marker_d65930b41be0c791cd79d6a32fa5f812.bindPopup(popup_e6d56eedb528b153babec67a4210755f)
+        ;
+
+        
+    
+    
+            tile_layer_936ab8c6a7950aa5ec333a97970c550d.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            marker_cluster_4248954a9a71f3f0720f0d4e58c471e2.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            var circle_marker_70a93e4f3cdcb439e0f051ff9133c6c9 = L.circleMarker(
+                [-39.49815710728098, -127.25731439585418],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_4248954a9a71f3f0720f0d4e58c471e2);
+        
+    
+        var popup_faacc381f936319e29e065d9679f69f4 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_118929f81a4c057d110068fd586c8647 = $(`<div id="html_118929f81a4c057d110068fd586c8647" style="width: 100.0%; height: 100.0%;">IP: 236.4.72.146<br>Type: Ransomware<br>Severity: High<br>Risk Score: 85<br>Time: 2026-02-13 12:28:22</div>`)[0];
+                popup_faacc381f936319e29e065d9679f69f4.setContent(html_118929f81a4c057d110068fd586c8647);
+            
+        
+
+        circle_marker_70a93e4f3cdcb439e0f051ff9133c6c9.bindPopup(popup_faacc381f936319e29e065d9679f69f4)
+        ;
+
+        
+    
+    
+            tile_layer_936ab8c6a7950aa5ec333a97970c550d.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            marker_cluster_4248954a9a71f3f0720f0d4e58c471e2.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            var circle_marker_24fd2f1b00b95857464115ce8cbd788a = L.circleMarker(
+                [52.2124, 5.9749],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_4248954a9a71f3f0720f0d4e58c471e2);
+        
+    
+        var popup_ba1e4a5b4a9af2a6fef249a5aa730bee = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_212a83185d00f728be1f4e57a1f88b8e = $(`<div id="html_212a83185d00f728be1f4e57a1f88b8e" style="width: 100.0%; height: 100.0%;">IP: 217.103.222.67<br>Type: BruteForce<br>Severity: Medium<br>Risk Score: 65<br>Time: 2026-02-13 12:28:28</div>`)[0];
+                popup_ba1e4a5b4a9af2a6fef249a5aa730bee.setContent(html_212a83185d00f728be1f4e57a1f88b8e);
+            
+        
+
+        circle_marker_24fd2f1b00b95857464115ce8cbd788a.bindPopup(popup_ba1e4a5b4a9af2a6fef249a5aa730bee)
+        ;
+
+        
+    
+    
+            tile_layer_936ab8c6a7950aa5ec333a97970c550d.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            marker_cluster_4248954a9a71f3f0720f0d4e58c471e2.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            var circle_marker_5be8a4524b1bee02cb20ad751ff90447 = L.circleMarker(
+                [39.9819, -82.9048],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_4248954a9a71f3f0720f0d4e58c471e2);
+        
+    
+        var popup_889f4f130f6f1d3132b7269c079dba97 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_fa96804c10481645e800785724e40b75 = $(`<div id="html_fa96804c10481645e800785724e40b75" style="width: 100.0%; height: 100.0%;">IP: 55.99.243.217<br>Type: Malware<br>Severity: High<br>Risk Score: 84<br>Time: 2026-02-13 12:28:34</div>`)[0];
+                popup_889f4f130f6f1d3132b7269c079dba97.setContent(html_fa96804c10481645e800785724e40b75);
+            
+        
+
+        circle_marker_5be8a4524b1bee02cb20ad751ff90447.bindPopup(popup_889f4f130f6f1d3132b7269c079dba97)
+        ;
+
+        
+    
+    
+            tile_layer_936ab8c6a7950aa5ec333a97970c550d.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            marker_cluster_4248954a9a71f3f0720f0d4e58c471e2.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            var circle_marker_0b3dd9384a88394042a9c48407441ecc = L.circleMarker(
+                [40.7128, -74.006],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_4248954a9a71f3f0720f0d4e58c471e2);
+        
+    
+        var popup_db4557723d1a74f016008df2377c96e7 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e55f41907cdf86f2127b72cad4f1b045 = $(`<div id="html_e55f41907cdf86f2127b72cad4f1b045" style="width: 100.0%; height: 100.0%;">IP: 212.255.56.247<br>Type: Ransomware<br>Severity: Medium<br>Risk Score: 58<br>Time: 2026-02-13 12:28:39</div>`)[0];
+                popup_db4557723d1a74f016008df2377c96e7.setContent(html_e55f41907cdf86f2127b72cad4f1b045);
+            
+        
+
+        circle_marker_0b3dd9384a88394042a9c48407441ecc.bindPopup(popup_db4557723d1a74f016008df2377c96e7)
+        ;
+
+        
+    
+    
+            tile_layer_936ab8c6a7950aa5ec333a97970c550d.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            marker_cluster_4248954a9a71f3f0720f0d4e58c471e2.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            var circle_marker_e1b3378ca4cc822bf8c0df2857fa67d2 = L.circleMarker(
+                [56.1059, 10.1397],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_4248954a9a71f3f0720f0d4e58c471e2);
+        
+    
+        var popup_5169ff48aa24bc605da4e1d199f84f6f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_39fefd116ace544fe2eb075c92558f25 = $(`<div id="html_39fefd116ace544fe2eb075c92558f25" style="width: 100.0%; height: 100.0%;">IP: 83.90.5.176<br>Type: BruteForce<br>Severity: High<br>Risk Score: 84<br>Time: 2026-02-13 12:28:46</div>`)[0];
+                popup_5169ff48aa24bc605da4e1d199f84f6f.setContent(html_39fefd116ace544fe2eb075c92558f25);
+            
+        
+
+        circle_marker_e1b3378ca4cc822bf8c0df2857fa67d2.bindPopup(popup_5169ff48aa24bc605da4e1d199f84f6f)
+        ;
+
+        
+    
+    
+            tile_layer_936ab8c6a7950aa5ec333a97970c550d.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            marker_cluster_4248954a9a71f3f0720f0d4e58c471e2.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            var circle_marker_7ac62bc69615eac6d182ed01df945b88 = L.circleMarker(
+                [50.4501, 30.5234],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_4248954a9a71f3f0720f0d4e58c471e2);
+        
+    
+        var popup_92f48968ddf142ef49046d5f0a79b29a = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_4232a8eab92e3a210fa5e7cfeaf11c8f = $(`<div id="html_4232a8eab92e3a210fa5e7cfeaf11c8f" style="width: 100.0%; height: 100.0%;">IP: 88.155.122.227<br>Type: Ransomware<br>Severity: Medium<br>Risk Score: 64<br>Time: 2026-02-13 12:28:52</div>`)[0];
+                popup_92f48968ddf142ef49046d5f0a79b29a.setContent(html_4232a8eab92e3a210fa5e7cfeaf11c8f);
+            
+        
+
+        circle_marker_7ac62bc69615eac6d182ed01df945b88.bindPopup(popup_92f48968ddf142ef49046d5f0a79b29a)
+        ;
+
+        
+    
+    
+            tile_layer_936ab8c6a7950aa5ec333a97970c550d.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            marker_cluster_4248954a9a71f3f0720f0d4e58c471e2.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            var circle_marker_26eef4fc077ca8357380c8635b796857 = L.circleMarker(
+                [-38.15218224675252, 31.8035795376108],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_4248954a9a71f3f0720f0d4e58c471e2);
+        
+    
+        var popup_69de54383d4cc8cd79a4e6c68f51f0f0 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e191a2a0b23daaf8a5beed46f0e67c8d = $(`<div id="html_e191a2a0b23daaf8a5beed46f0e67c8d" style="width: 100.0%; height: 100.0%;">IP: 245.66.255.104<br>Type: Spyware<br>Severity: Medium<br>Risk Score: 50<br>Time: 2026-02-13 12:28:57</div>`)[0];
+                popup_69de54383d4cc8cd79a4e6c68f51f0f0.setContent(html_e191a2a0b23daaf8a5beed46f0e67c8d);
+            
+        
+
+        circle_marker_26eef4fc077ca8357380c8635b796857.bindPopup(popup_69de54383d4cc8cd79a4e6c68f51f0f0)
+        ;
+
+        
+    
+    
+            tile_layer_936ab8c6a7950aa5ec333a97970c550d.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            marker_cluster_4248954a9a71f3f0720f0d4e58c471e2.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            var circle_marker_956e4141d3ede397a8ac6c426d3c526a = L.circleMarker(
+                [8.95035430620959, -173.6912835091649],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_4248954a9a71f3f0720f0d4e58c471e2);
+        
+    
+        var popup_e867219b9309976e586a8de33da29f0a = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_5cec906f0bd42a7e5e9f1370bb6c542a = $(`<div id="html_5cec906f0bd42a7e5e9f1370bb6c542a" style="width: 100.0%; height: 100.0%;">IP: 254.149.242.74<br>Type: Phishing<br>Severity: Low<br>Risk Score: 28<br>Time: 2026-02-13 12:29:03</div>`)[0];
+                popup_e867219b9309976e586a8de33da29f0a.setContent(html_5cec906f0bd42a7e5e9f1370bb6c542a);
+            
+        
+
+        circle_marker_956e4141d3ede397a8ac6c426d3c526a.bindPopup(popup_e867219b9309976e586a8de33da29f0a)
+        ;
+
+        
+    
+    
+            tile_layer_936ab8c6a7950aa5ec333a97970c550d.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            marker_cluster_4248954a9a71f3f0720f0d4e58c471e2.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            var circle_marker_af61ddf5fe2d2ac98a179596e44afcb0 = L.circleMarker(
+                [37.5521, 126.9505],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_4248954a9a71f3f0720f0d4e58c471e2);
+        
+    
+        var popup_bfaf6d4be573fa248820a82abe531386 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_da63cd973e9bef54c00894f49dfef15e = $(`<div id="html_da63cd973e9bef54c00894f49dfef15e" style="width: 100.0%; height: 100.0%;">IP: 163.239.101.147<br>Type: BruteForce<br>Severity: Low<br>Risk Score: 4<br>Time: 2026-02-13 12:29:09</div>`)[0];
+                popup_bfaf6d4be573fa248820a82abe531386.setContent(html_da63cd973e9bef54c00894f49dfef15e);
+            
+        
+
+        circle_marker_af61ddf5fe2d2ac98a179596e44afcb0.bindPopup(popup_bfaf6d4be573fa248820a82abe531386)
+        ;
+
+        
+    
+    
+            tile_layer_936ab8c6a7950aa5ec333a97970c550d.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            marker_cluster_4248954a9a71f3f0720f0d4e58c471e2.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            var circle_marker_f467e069ab5d7da17987cdb1154dcc67 = L.circleMarker(
+                [50.1169, 8.6837],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_4248954a9a71f3f0720f0d4e58c471e2);
+        
+    
+        var popup_fdeb02a66ce3c4ac93bcfafece528280 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_74e3f5c9cfe6b70ebe1c6c4b18ea93e8 = $(`<div id="html_74e3f5c9cfe6b70ebe1c6c4b18ea93e8" style="width: 100.0%; height: 100.0%;">IP: 208.6.147.30<br>Type: Spyware<br>Severity: High<br>Risk Score: 94<br>Time: 2026-02-13 12:29:15</div>`)[0];
+                popup_fdeb02a66ce3c4ac93bcfafece528280.setContent(html_74e3f5c9cfe6b70ebe1c6c4b18ea93e8);
+            
+        
+
+        circle_marker_f467e069ab5d7da17987cdb1154dcc67.bindPopup(popup_fdeb02a66ce3c4ac93bcfafece528280)
+        ;
+
+        
+    
+    
+            tile_layer_936ab8c6a7950aa5ec333a97970c550d.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            marker_cluster_4248954a9a71f3f0720f0d4e58c471e2.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            var circle_marker_8cb66c50fd61967ec5240189f4b4fa89 = L.circleMarker(
+                [-19.5892, -65.7509],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_4248954a9a71f3f0720f0d4e58c471e2);
+        
+    
+        var popup_826fe1acc8101834bf9fa5017fadbc33 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f3ab1cd6465df322768e9b28edccee07 = $(`<div id="html_f3ab1cd6465df322768e9b28edccee07" style="width: 100.0%; height: 100.0%;">IP: 186.27.62.110<br>Type: Spyware<br>Severity: Low<br>Risk Score: 7<br>Time: 2026-02-13 12:29:20</div>`)[0];
+                popup_826fe1acc8101834bf9fa5017fadbc33.setContent(html_f3ab1cd6465df322768e9b28edccee07);
+            
+        
+
+        circle_marker_8cb66c50fd61967ec5240189f4b4fa89.bindPopup(popup_826fe1acc8101834bf9fa5017fadbc33)
+        ;
+
+        
+    
+    
+            tile_layer_936ab8c6a7950aa5ec333a97970c550d.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            marker_cluster_4248954a9a71f3f0720f0d4e58c471e2.addTo(map_862e3a02e093cdc3aa5b30440766bce9);
+        
+    
+            var circle_marker_9789f08ec733bd57d3e2b8eae58f16e8 = L.circleMarker(
+                [41.7197, 123.47],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_4248954a9a71f3f0720f0d4e58c471e2);
+        
+    
+        var popup_a0ee8ee5cad2f560584c1384bdc754c8 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c4786d82d0607e034e84fb653639b72b = $(`<div id="html_c4786d82d0607e034e84fb653639b72b" style="width: 100.0%; height: 100.0%;">IP: 123.245.70.245<br>Type: Spyware<br>Severity: Medium<br>Risk Score: 42<br>Time: 2026-02-13 12:29:26</div>`)[0];
+                popup_a0ee8ee5cad2f560584c1384bdc754c8.setContent(html_c4786d82d0607e034e84fb653639b72b);
+            
+        
+
+        circle_marker_9789f08ec733bd57d3e2b8eae58f16e8.bindPopup(popup_a0ee8ee5cad2f560584c1384bdc754c8)
+        ;
+
+        
+    
+</script>
+</html>

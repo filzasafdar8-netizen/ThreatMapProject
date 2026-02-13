@@ -1,0 +1,6 @@
+IP,ThreatType,Severity
+8.8.8.8,Malware,High
+1.1.1.1,Phishing,Medium
+142.250.200.14,Ransomware,High
+45.77.23.11,BruteForce,Low
+203.0.113.45,Spyware,Medium
